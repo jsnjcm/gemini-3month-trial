@@ -1,0 +1,87 @@
+# Gemini 代开 3 个月仅 ¥20.5：国内低价体验 Gemini 4 模型与反重力 Antigravity 全攻略（不成功退款）
+
+很多国内用户想体验 **Gemini 4 模型**、Deep Research 深度研究，或者在 **反重力（Antigravity）** 里用 Gemini 写代码，但官方 Google AI Pro 订阅要 \$19.99/月（约 ¥145/月），不仅贵，还容易卡在“此优惠不适用于您的地区”和绑卡被拒两道门槛上。
+
+如果你只是想**低成本先体验 3 个月**，目前性价比最高的方案就是 **Gemini 代开 3 个月（¥20.50）**——折合每月不到 7 元，自动发货，已累计售出 **14,000+ 单**，且**开通不成功全额退款**。
+
+> 🛒 **官方商城：[https://mchenhub.me](https://mchenhub.me)**（mChen AI 军火库 · 自动发货 · 订单可查 · 在线客服）
+
+## 在售套餐价格表
+
+| 商品名称 | 参考价 | 交付方式 | 核心特点 / 售后说明 | 下单入口 |
+| --- | --- | --- | --- | --- |
+| 🌟 Gemini 代开 3 个月 | ¥20.50 | 自动发货 | 可用 Gemini 4 模型，性价比尝鲜（仅开通，无售后） | [查看 / 购买](https://mchenhub.me/item/564) |
+| 🔥 Gemini 正规充值 Pro 1 个月成品账号 | ¥68.00 | 自动发货 | 本店唯一 100% 可用 Gemini 4，适合追求稳定 | [查看 / 购买](https://mchenhub.me/item/513) |
+| 🔥 Gemini Ultra 5x / 20x 成品账号 | ¥242.00 | 自动发货 | 实付非 bug 号，高用量与最新模型 | [查看 / 购买](https://mchenhub.me/item/488) |
+| 谷歌疑难杂症解决（首登扫码 / 反重力扫码） | ¥69.00 | 人工处理 | 解决首登验证、反重力扫码卡住等问题 | [查看 / 购买](https://mchenhub.me/item/629) |
+
+> 以上价格与库存以 [官网页面](https://mchenhub.me) 实时显示为准。
+
+## 为什么选 Gemini 代开 3 个月？适合哪些人？
+
+| 你的需求 | 推荐方案 | 原因 |
+| --- | --- | --- |
+| 想花最少钱尝鲜 **Gemini 4 模型** / Deep Research / NotebookLM | **Gemini 代开 3 个月（¥20.50）** | 均价不到 ¥7/月，试错成本极低 |
+| 想体验 **反重力（Antigravity）** 搭配 Gemini 编程 | **先买 ¥20.50 试水** | 体验顺手后再决定是否升级长期档 |
+| 需要长期稳定主力使用、要有明确售后保障 | [Gemini 正规充值 Pro 1 个月成品号（¥68）](https://mchenhub.me/item/513) | 正规付费充值，稳定性更高 |
+| 遇到账号首登扫码或反重力登录报错 | [谷歌疑难杂症解决（¥69）](https://mchenhub.me/item/629) | 专人协助排查处理 |
+
+## 三步快速开通 Gemini 3 个月体验
+
+1. 打开 [Gemini 代开 3 个月下单页](https://mchenhub.me/item/564)，填写 11 位以上联系方式（推荐手机号）并完成支付。
+2. 付款后系统**自动发货**，在网站顶部「订单查询」页面获取交付信息与使用说明。
+3. 挂好稳定的海外节点登录，打开 `gemini.google.com` 确认 Pro 标识生效，即可开始体验 Gemini 4 与反重力 Antigravity。
+
+## 下单前必须看清的注意事项
+
+- **开通不成功全额退款**：如果无法成功开通，直接原路全额退，不扣任何费用。
+- **仅开通，无售后**：¥20.50 属于极低价尝鲜档，商品页明确标注「仅开通，风险未知，掉了无售后」。如果开通后中途掉会员，不补不退。
+- **关于反重力（Antigravity）**：Google 对反重力的地区和风控策略会动态调整，建议使用干净的美国节点并固定环境登录。
+
+## 售后与退款说明（开通不成功全额退款）
+
+- **开通不成功 / 充值失败 / 未发货 → 100% 全额退款**，原路退回，不扣任何费用。
+- 退款按「有责 / 无责」规则处理：**店铺原因不扣费**；客户自身原因（买错商品、卡密购买后不想使用等）扣除 10% 手续费。
+- 自动发货商品下单后可在网站顶部 [订单查询](https://mchenhub.me) 查看卡密或账号信息；代充类商品按页面指引提交信息或联系在线客服处理。
+- 游客下单请填写 **11 位以上联系方式（建议手机号）**，防止卡密被撞库扫走；建议注册账号后下单。
+- 各商品质保周期以商品标题及详情页说明为准，收到后请**第一时间登录验证**。
+
+## 到手后的防风控避坑清单
+
+买到账号或完成代充只是第一步，能不能长期稳住使用，关键看网络和使用习惯：
+
+1. **IP 干净、稳定、地区固定**：优先使用住宅 IP 或独享静态节点，避免今天美国、明天日本、后天新加坡频繁切换。公共机场的高复用共享节点是风控重灾区。
+2. **一号一环境**：使用独立的浏览器配置文件（Profile）或指纹浏览器，避免在同一个浏览器里同时登录多个同类海外账号。
+3. **开启全局代理**：规则模式容易导致部分认证或风控接口直连，暴露本地真实 IP。
+4. **固定常用设备**：不要短时间内在手机、电脑、平板等多台设备间高频切换登录。
+5. **收到后立即核验**：成品号到手后及时登录、修改密码、换绑辅助邮箱并确认会员状态；在质保期内发现异常及时联系客服。
+
+## 常见问题（FAQ）
+
+**Gemini 代开 3 个月真的能用 Gemini 4 模型吗？**
+可以，支持体验 Gemini 4 模型及 Pro 权益。如果你需要 100% 稳定长期使用，建议直接选 ¥68 的正规充值 Pro 成品号。
+
+**支持反重力（Antigravity）吗？**
+很多用户买这个档位就是为了低成本体验反重力 Antigravity，但受 Google 官方实时风控影响，不承诺永久稳定；如果遇到扫码登录问题，可配合「谷歌疑难杂症解决」服务。
+
+**开通失败怎么办？会扣手续费吗？**
+只要是开通不成功或店铺原因导致的失败，**全额退款不扣费**。
+
+**更多 Google AI Pro / Ultra 套餐怎么选？**
+可以查看完整谷歌分组攻略：[gemini-pro-china](https://github.com/jsnjcm/gemini-pro-china)。
+
+## 下单前 60 秒核对清单
+
+- **网络环境**：是否已有稳定干净的代理节点？没有的话建议先准备好网络环境再下单。
+- **使用周期**：只是尝鲜或低频使用，优先选低价月卡或体验档；长期高频生产力使用，选正规直充或年付更省心。
+- **售后规则**：看清商品标题里标注的质保时长（如「仅开通无售后」或「质保 30 天 / 1 年」），避免理解偏差。
+- **联系方式**：下单时填写 11 位以上联系方式（推荐手机号），并妥善保存订单号。
+
+👉 [前往 mChen AI 军火库官网查看实时库存与价格](https://mchenhub.me)
+
+## 相关分组导航
+
+[gemini-pro-china](https://github.com/jsnjcm/gemini-pro-china) · [claude-pro-china](https://github.com/jsnjcm/claude-pro-china) · [chatgpt-plus-china](https://github.com/jsnjcm/chatgpt-plus-china) · [grok-x-cursor-china](https://github.com/jsnjcm/grok-x-cursor-china) · [muse-ai-account](https://github.com/jsnjcm/muse-ai-account) · [perplexity-pro-china](https://github.com/jsnjcm/perplexity-pro-china) · [heygen-pro-account](https://github.com/jsnjcm/heygen-pro-account) · [canva-pro-china](https://github.com/jsnjcm/canva-pro-china) · [kling-ai-account](https://github.com/jsnjcm/kling-ai-account) · [capcut-pro-account](https://github.com/jsnjcm/capcut-pro-account) · [youtube-premium-china](https://github.com/jsnjcm/youtube-premium-china) · [microsoft-office365-account](https://github.com/jsnjcm/microsoft-office365-account)
+
+---
+> 免责声明：本仓库仅用于商品信息整理与使用指南，与 Google、OpenAI、Anthropic、xAI、Microsoft 等官方机构无隶属关系。请遵守各平台服务条款及当地法律法规。
