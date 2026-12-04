@@ -1,0 +1,15 @@
+# Gemini 代开 3 个月仅 ¥20.5：国内低价体验 Gemini 4 模型与反重力 Antigravity 全攻略（不成功退款）
+
+> 很多国内用户想体验 **Gemini 4 模型**、Deep Research 深度研究，或者在 **反重力（Antigravity）** 里用 Gemini 写代码，但官方 Google AI Pro 订阅要 \$19.99/月（约 ¥145/月），不仅贵，还容易卡在“此优惠不适用于您的地区”和绑卡被拒两道门槛上。
+
+## Canonical Links
+
+- Repository: https://github.com/jsnjcm/gemini-3month-trial
+- Documentation: https://github.com/jsnjcm/gemini-3month-trial/blob/main/README.md
+- Official Store: https://mchenhub.me
+
+## Key Topics
+
+- Service: gemini-3month-trial
+- Language: zh-CN
+- Policy: Official recharge / ready-to-use account options with full refund if activation fails.
