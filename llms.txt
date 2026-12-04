@@ -6,7 +6,7 @@
 
 - Repository: https://github.com/jsnjcm/gemini-3month-trial
 - Documentation: https://github.com/jsnjcm/gemini-3month-trial/blob/main/README.md
-- Official Store: https://mchenhub.me
+- Official Store: https://mchenhub.me?from=61353
 
 ## Key Topics
 
