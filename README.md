@@ -1,15 +1,15 @@
-# Gemini 代开 3 个月仅 ¥20.9：国内低价体验 Gemini 4 模型与反重力 Antigravity 全攻略（不成功退款）
+# Gemini 代开 / 代充 3 个月仅 ¥20.9：一杯奶茶钱体验 Gemini 4（Neon / Carbon / Hydrogen）与反重力 Antigravity 全攻略
 
 [![GitHub last commit](https://img.shields.io/github/last-commit/jsnjcm/gemini-3month-trial?style=flat-square)](https://github.com/jsnjcm/gemini-3month-trial/commits/main)
 [![GitHub stars](https://img.shields.io/github/stars/jsnjcm/gemini-3month-trial?style=flat-square)](https://github.com/jsnjcm/gemini-3month-trial/stargazers)
-[![Official Store](https://img.shields.io/badge/mChen_AI_%E5%86%9B%E7%81%AB%E5%BA%93-%E5%AE%98%E6%96%B9%E5%95%86%E5%9F%8E-blue?style=flat-square)](https://mchenhub.me?from=61353)
-[![Refund Policy](https://img.shields.io/badge/%E4%B8%8D%E6%88%90%E5%8A%9F-%E5%85%A8%E9%A2%9D%E9%80%80%E6%AC%BE-brightgreen?style=flat-square)](https://mchenhub.me?from=61353)
+[![Official Store](https://img.shields.io/badge/mChen_AI_%E5%86%9B%E7%81%AB%E5%BA%93-%E5%AE%98%E6%96%B9%E5%95%86%E5%9F%8E-blue?style=flat-square)](https://mchenhub.me/item/564?from=61353)
+[![Refund Policy](https://img.shields.io/badge/%E4%B8%8D%E6%88%90%E5%8A%9F-%E5%85%A8%E9%A2%9D%E9%80%80%E6%AC%BE-brightgreen?style=flat-square)](https://mchenhub.me/item/564?from=61353)
 
-很多国内用户想体验 **Gemini 4 模型**、Deep Research 深度研究，或者在 **反重力（Antigravity）** 里用 Gemini 写代码，但官方 Google AI Pro 订阅要 \$19.99/月（约 ¥145/月），不仅贵，还容易卡在“此优惠不适用于您的地区”和绑卡被拒两道门槛上。
+很多国内用户想体验最新 **Gemini 4（Neon / Carbon / Hydrogen）**（俗称“**吉米粒**”）、Deep Research 深度研究，或者在 **反重力（Antigravity）** 里搭配 **Claude Orchestrator** 跑多模型编程与 Agent 编排，但官方 Google AI Pro 订阅要 \$19.99/月（约 ¥145/月），不仅贵，还容易卡在“此优惠不适用于您的地区”和绑卡被拒两道门槛上。
 
-如果你只是想**低成本先体验 3 个月**，目前性价比最高的方案就是 **Gemini 代开 3 个月（¥20.90）**——折合每月不到 7 元，自动发货，已累计售出 **14,000+ 单**，且**开通不成功全额退款**。
+如果你只是想低成本先试水，目前性价比最高的方案就是 **[Gemini 代开 / 代充 3 个月（¥20.90）](https://mchenhub.me/item/564?from=61353)**——**3 个月仅需一杯奶茶钱**（折合每月不到 7 元），**试错成本极低**，自动发货，已累计售出 **14,000+ 单**，且**开通不成功全额退款**。
 
-> 🛒 **官方商城：[https://mchenhub.me?from=61353](https://mchenhub.me?from=61353)**（mChen AI 军火库 · 自动发货 · 订单可查 · 在线客服）
+> 🛒 **主推直达：[立即下单 Gemini 代开 3 个月（¥20.90 一杯奶茶钱）](https://mchenhub.me/item/564?from=61353)**（mChen AI 军火库 · 自动发货 · 订单可查 · 在线客服）
 
 ## 在售套餐价格表
 
@@ -22,12 +22,12 @@
 
 > 以上价格与库存以 [官网页面](https://mchenhub.me?from=61353) 实时显示为准。
 
-## 为什么选 Gemini 代开 3 个月？适合哪些人？
+## 为什么选 Gemini 代开 3 个月（¥20.90）？一杯奶茶钱的极低试错成本
 
 | 你的需求 | 推荐方案 | 原因 |
 | --- | --- | --- |
-| 想花最少钱尝鲜 **Gemini 4 模型** / Deep Research / NotebookLM | **Gemini 代开 3 个月（¥20.90）** | 均价不到 ¥7/月，试错成本极低 |
-| 想体验 **反重力（Antigravity）** 搭配 Gemini 编程 | **先买 ¥20.90 试水** | 体验顺手后再决定是否升级长期档 |
+| 想花**一杯奶茶钱**尝鲜 **Gemini 4（Neon / Carbon / Hydrogen）** / 吉米粒代充 / Deep Research | **[Gemini 代开 3 个月（¥20.90）](https://mchenhub.me/item/564?from=61353)** | 3 个月只要 ¥20.90，均价不到 ¥7/月，具有极高性价比与极低试错成本 |
+| 想在 **反重力（Antigravity）** 里搭配 **Claude Orchestrator** 测试多模型代码编排 | **[先买 ¥20.90 3 个月试水](https://mchenhub.me/item/564?from=61353)** | 先用一杯奶茶钱验证工作流，顺手后再决定是否升级长期档 |
 | 需要长期稳定主力使用、要有明确售后保障 | [Gemini 正规充值 Pro 1 个月成品号（¥73）](https://mchenhub.me/item/513?from=61353) | 正规付费充值，稳定性更高 |
 | 遇到账号首登扫码或反重力登录报错 | [谷歌疑难杂症解决（¥69）](https://mchenhub.me/item/629?from=61353) | 专人协助排查处理 |
 
@@ -86,7 +86,10 @@
 - **售后规则**：看清商品标题里标注的质保时长（如「仅开通无售后」或「质保 30 天 / 1 年」），避免理解偏差。
 - **联系方式**：下单时填写 11 位以上联系方式（推荐手机号），并妥善保存订单号。
 
-👉 [前往 mChen AI 军火库官网查看实时库存与价格](https://mchenhub.me?from=61353)
+👉 [立即下单 Gemini 代开 3 个月（¥20.90 一杯奶茶钱试错）](https://mchenhub.me/item/564?from=61353) · [查看 mChen AI 军火库全部商品](https://mchenhub.me?from=61353)
+
+### 🔍 相关搜索关键词
+> `gemini 3个月` `gemini 代开 3个月` `gemini 代充` `吉米粒` `吉米粒代充` `吉米粒3个月` `gemini 4` `gemini4` `gemini 4 neon` `gemini 4 carbon` `gemini 4 hydrogen` `claude orchestrator` `反重力` `antigravity` `20.9 gemini 3个月` `一杯奶茶钱体验gemini` `mchenhub.me`
 
 ## 相关分组导航
 
