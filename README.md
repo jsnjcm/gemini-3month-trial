@@ -1,8 +1,13 @@
-# Gemini 代开 3 个月仅 ¥20.5：国内低价体验 Gemini 4 模型与反重力 Antigravity 全攻略（不成功退款）
+# Gemini 代开 3 个月仅 ¥20.9：国内低价体验 Gemini 4 模型与反重力 Antigravity 全攻略（不成功退款）
+
+[![GitHub last commit](https://img.shields.io/github/last-commit/jsnjcm/gemini-3month-trial?style=flat-square)](https://github.com/jsnjcm/gemini-3month-trial/commits/main)
+[![GitHub stars](https://img.shields.io/github/stars/jsnjcm/gemini-3month-trial?style=flat-square)](https://github.com/jsnjcm/gemini-3month-trial/stargazers)
+[![Official Store](https://img.shields.io/badge/mChen_AI_%E5%86%9B%E7%81%AB%E5%BA%93-%E5%AE%98%E6%96%B9%E5%95%86%E5%9F%8E-blue?style=flat-square)](https://mchenhub.me)
+[![Refund Policy](https://img.shields.io/badge/%E4%B8%8D%E6%88%90%E5%8A%9F-%E5%85%A8%E9%A2%9D%E9%80%80%E6%AC%BE-brightgreen?style=flat-square)](https://mchenhub.me)
 
 很多国内用户想体验 **Gemini 4 模型**、Deep Research 深度研究，或者在 **反重力（Antigravity）** 里用 Gemini 写代码，但官方 Google AI Pro 订阅要 \$19.99/月（约 ¥145/月），不仅贵，还容易卡在“此优惠不适用于您的地区”和绑卡被拒两道门槛上。
 
-如果你只是想**低成本先体验 3 个月**，目前性价比最高的方案就是 **Gemini 代开 3 个月（¥20.50）**——折合每月不到 7 元，自动发货，已累计售出 **14,000+ 单**，且**开通不成功全额退款**。
+如果你只是想**低成本先体验 3 个月**，目前性价比最高的方案就是 **Gemini 代开 3 个月（¥20.90）**——折合每月不到 7 元，自动发货，已累计售出 **14,000+ 单**，且**开通不成功全额退款**。
 
 > 🛒 **官方商城：[https://mchenhub.me](https://mchenhub.me)**（mChen AI 军火库 · 自动发货 · 订单可查 · 在线客服）
 
@@ -10,8 +15,8 @@
 
 | 商品名称 | 参考价 | 交付方式 | 核心特点 / 售后说明 | 下单入口 |
 | --- | --- | --- | --- | --- |
-| 🌟 Gemini 代开 3 个月 | ¥20.50 | 自动发货 | 可用 Gemini 4 模型，性价比尝鲜（仅开通，无售后） | [查看 / 购买](https://mchenhub.me/item/564) |
-| 🔥 Gemini 正规充值 Pro 1 个月成品账号 | ¥68.00 | 自动发货 | 本店唯一 100% 可用 Gemini 4，适合追求稳定 | [查看 / 购买](https://mchenhub.me/item/513) |
+| 🌟 Gemini 代开 3 个月 | ¥20.90 | 自动发货 | 可用 Gemini 4 模型，性价比尝鲜（仅开通，无售后） | [查看 / 购买](https://mchenhub.me/item/564) |
+| 🔥 Gemini 正规充值 Pro 1 个月成品账号 | ¥73.00 | 自动发货 | 本店唯一 100% 可用 Gemini 4，适合追求稳定 | [查看 / 购买](https://mchenhub.me/item/513) |
 | 🔥 Gemini Ultra 5x / 20x 成品账号 | ¥242.00 | 自动发货 | 实付非 bug 号，高用量与最新模型 | [查看 / 购买](https://mchenhub.me/item/488) |
 | 谷歌疑难杂症解决（首登扫码 / 反重力扫码） | ¥69.00 | 人工处理 | 解决首登验证、反重力扫码卡住等问题 | [查看 / 购买](https://mchenhub.me/item/629) |
 
@@ -21,9 +26,9 @@
 
 | 你的需求 | 推荐方案 | 原因 |
 | --- | --- | --- |
-| 想花最少钱尝鲜 **Gemini 4 模型** / Deep Research / NotebookLM | **Gemini 代开 3 个月（¥20.50）** | 均价不到 ¥7/月，试错成本极低 |
-| 想体验 **反重力（Antigravity）** 搭配 Gemini 编程 | **先买 ¥20.50 试水** | 体验顺手后再决定是否升级长期档 |
-| 需要长期稳定主力使用、要有明确售后保障 | [Gemini 正规充值 Pro 1 个月成品号（¥68）](https://mchenhub.me/item/513) | 正规付费充值，稳定性更高 |
+| 想花最少钱尝鲜 **Gemini 4 模型** / Deep Research / NotebookLM | **Gemini 代开 3 个月（¥20.90）** | 均价不到 ¥7/月，试错成本极低 |
+| 想体验 **反重力（Antigravity）** 搭配 Gemini 编程 | **先买 ¥20.90 试水** | 体验顺手后再决定是否升级长期档 |
+| 需要长期稳定主力使用、要有明确售后保障 | [Gemini 正规充值 Pro 1 个月成品号（¥73）](https://mchenhub.me/item/513) | 正规付费充值，稳定性更高 |
 | 遇到账号首登扫码或反重力登录报错 | [谷歌疑难杂症解决（¥69）](https://mchenhub.me/item/629) | 专人协助排查处理 |
 
 ## 三步快速开通 Gemini 3 个月体验
@@ -35,7 +40,7 @@
 ## 下单前必须看清的注意事项
 
 - **开通不成功全额退款**：如果无法成功开通，直接原路全额退，不扣任何费用。
-- **仅开通，无售后**：¥20.50 属于极低价尝鲜档，商品页明确标注「仅开通，风险未知，掉了无售后」。如果开通后中途掉会员，不补不退。
+- **仅开通，无售后**：¥20.90 属于极低价尝鲜档，商品页明确标注「仅开通，风险未知，掉了无售后」。如果开通后中途掉会员，不补不退。
 - **关于反重力（Antigravity）**：Google 对反重力的地区和风控策略会动态调整，建议使用干净的美国节点并固定环境登录。
 
 ## 售后与退款说明（开通不成功全额退款）
@@ -58,16 +63,20 @@
 
 ## 常见问题（FAQ）
 
-**Gemini 代开 3 个月真的能用 Gemini 4 模型吗？**
-可以，支持体验 Gemini 4 模型及 Pro 权益。如果你需要 100% 稳定长期使用，建议直接选 ¥68 的正规充值 Pro 成品号。
+### Gemini 代开 3 个月真的能用 Gemini 4 模型吗？
 
-**支持反重力（Antigravity）吗？**
-很多用户买这个档位就是为了低成本体验反重力 Antigravity，但受 Google 官方实时风控影响，不承诺永久稳定；如果遇到扫码登录问题，可配合「谷歌疑难杂症解决」服务。
+可以，支持体验 Gemini 4 模型及 Pro 权益（均价不到 ¥7/月）。如果你需要 100% 稳定长期使用，建议直接选 ¥73 的正规充值 Pro 成品号。
 
-**开通失败怎么办？会扣手续费吗？**
-只要是开通不成功或店铺原因导致的失败，**全额退款不扣费**。
+### 支持反重力（Antigravity）吗？
 
-**更多 Google AI Pro / Ultra 套餐怎么选？**
+很多用户买这个档位就是为了低成本体验反重力 Antigravity，但受 Google 官方实时风控影响，不承诺永久稳定；如果遇到首登扫码或反重力扫码卡住问题，可配合「谷歌疑难杂症解决」服务（¥69）。
+
+### 开通失败怎么办？会扣手续费吗？
+
+只要是开通不成功、充值失败或店铺原因导致的失败，**100% 全额退款不扣费**；客户自身原因退款按页面规则扣除 10% 手续费。
+
+### 更多 Google AI Pro / Ultra 套餐怎么选？
+
 可以查看完整谷歌分组攻略：[gemini-pro-china](https://github.com/jsnjcm/gemini-pro-china)。
 
 ## 下单前 60 秒核对清单
