@@ -31,6 +31,14 @@
 | 需要长期稳定主力使用、要有明确售后保障 | [Gemini 正规充值 Pro 1 个月成品号（¥73）](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-3month-trial) | 正规付费充值，稳定性更高 |
 | 遇到账号首登扫码或反重力登录报错 | [谷歌疑难杂症解决（¥69）](https://mchen-go.jsnjcm-go.workers.dev/item/629?r=gemini-3month-trial) | 专人协助排查处理 |
 
+## Gemini 免费版 / 学生价 vs ¥20.90 3 个月体验档怎么选？
+
+很多用户会先搜 **Gemini 免费**、**反重力免费（Antigravity 免费）** 或 **Gemini 学生价 / 反重力学生价**，这里直接说清区别，帮你省掉折腾时间：
+
+- **Gemini 免费 / 反重力免费**：免费档配额很低、高峰期容易限流降级，且无法完整体验 **Gemini 4（Neon / Carbon / Hydrogen）** 与 Antigravity 高频编程配额；官方 1 个月免费试用则必须绑定海外信用卡，国内极易触发地区/绑卡拒付。
+- **Gemini 学生价 / 反重力学生价**：官方教育优惠通常要求海外 `.edu` 邮箱与学生身份认证，国内用户很难通过，找人过审成本也不低。
+- **¥20.90 / 3 个月代开（一杯奶茶钱）**：**免海外卡、免学生认证、自动发货**，折合每月不到 ¥7，比折腾免费试用或学生价更省心，**开通不成功全额退款**，是性价比最高的试错方案。
+
 ## 三步快速开启 Gemini 体验 / 反重力体验（Antigravity 体验）3 个月
 
 1. 打开 [Gemini 代开 3 个月下单页](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial)，填写 11 位以上联系方式（推荐手机号）并完成支付。
@@ -89,7 +97,7 @@
 👉 [立即下单 Gemini 代开 3 个月（¥20.90 一杯奶茶钱试错）](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial) · [查看 mChen AI 军火库全部商品](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3month-trial)
 
 ### 🔍 相关搜索关键词
-> `gemini体验` `Gemini 体验` `反重力体验` `谷歌反重力体验` `antigravity 体验` `Antigravity体验` `gemini 3个月` `gemini 代开 3个月` `gemini 代充` `吉米粒` `吉米粒代充` `吉米粒3个月` `gemini 4` `gemini4` `gemini 4 neon` `gemini 4 carbon` `gemini 4 hydrogen` `claude orchestrator` `反重力` `antigravity` `20.9 gemini 3个月` `一杯奶茶钱体验gemini` `mchenhub.me`
+> `gemini体验` `Gemini 体验` `反重力体验` `谷歌反重力体验` `antigravity 体验` `Antigravity体验` `gemini免费` `Gemini 免费` `gemini免费试用` `反重力免费` `antigravity 免费` `谷歌反重力免费` `gemini学生价` `gemini学生价格` `gemini学生优惠` `反重力学生价` `antigravity 学生价` `gemini 3个月` `gemini 代开 3个月` `gemini 代充` `吉米粒` `吉米粒代充` `吉米粒3个月` `gemini 4` `gemini4` `gemini 4 neon` `gemini 4 carbon` `gemini 4 hydrogen` `claude orchestrator` `反重力` `antigravity` `20.9 gemini 3个月` `一杯奶茶钱体验gemini` `mchenhub.me`
 
 ## 相关分组导航
 
