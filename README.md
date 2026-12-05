@@ -15,12 +15,12 @@
 
 | 商品名称 | 参考价 | 交付方式 | 核心特点 / 售后说明 | 下单入口 |
 | --- | --- | --- | --- | --- |
-| 🌟 Gemini 代开 3 个月 | ¥20.90 | 自动发货 | 可用 Gemini 4 模型，性价比尝鲜（仅开通，无售后） | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial) |
-| 🔥 Gemini 正规充值 Pro 1 个月成品账号 | ¥73.00 | 自动发货 | 本店唯一 100% 可用 Gemini 4，适合追求稳定 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-3month-trial) |
-| 🔥 Gemini Ultra 5x / 20x 成品账号 | ¥242.00 | 自动发货 | 实付非 bug 号，高用量与最新模型 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/488?r=gemini-3month-trial) |
-| 谷歌疑难杂症解决（首登扫码 / 反重力扫码） | ¥69.00 | 人工处理 | 解决首登验证、反重力扫码卡住等问题 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/629?r=gemini-3month-trial) |
+| 🌟 Gemini 代开 3 个月 | ¥20.90 | 自动发货 | 可用 Gemini 4 模型，性价比尝鲜（仅开通，无售后） | [查看并购买 Gemini 代开 3 个月](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial) |
+| 🔥 Gemini 正规充值 Pro 1 个月成品账号 | ¥73.00 | 自动发货 | 本店唯一 100% 可用 Gemini 4，适合追求稳定 | [查看并购买 Gemini 正规充值 Pro 1 个月成品账号](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-3month-trial) |
+| 🔥 Gemini Ultra 5x / 20x 成品账号 | ¥242.00 | 自动发货 | 实付非 bug 号，高用量与最新模型 | [查看并购买 Gemini Ultra 5x / 20x 成品账号](https://mchen-go.jsnjcm-go.workers.dev/item/488?r=gemini-3month-trial) |
+| 谷歌疑难杂症解决（首登扫码 / 反重力扫码） | ¥69.00 | 人工处理 | 解决首登验证、反重力扫码卡住等问题 | [查看并购买 谷歌疑难杂症解决（首登扫码 / 反重力扫码）](https://mchen-go.jsnjcm-go.workers.dev/item/629?r=gemini-3month-trial) |
 
-> 以上价格与库存以 [官网页面](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3month-trial) 实时显示为准。
+> 以上价格与库存以 [mChen AI 军火库官网实时库存与价格页](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3month-trial) 实时显示为准。
 
 ## 为什么选 Gemini 代开 3 个月（¥20.90）？一杯奶茶钱的极低试错成本
 
@@ -55,7 +55,7 @@
 
 - **开通不成功 / 充值失败 / 未发货 → 100% 全额退款**，原路退回，不扣任何费用。
 - 退款按「有责 / 无责」规则处理：**店铺原因不扣费**；客户自身原因（买错商品、卡密购买后不想使用等）扣除 10% 手续费。
-- 自动发货商品下单后可在网站顶部 [订单查询](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3month-trial) 查看卡密或账号信息；代充类商品按页面指引提交信息或联系在线客服处理。
+- 自动发货商品下单后可在网站顶部 [mChen AI 军火库自助订单查询入口](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3month-trial) 查看卡密或账号信息；代充类商品按页面指引提交信息或联系在线客服处理。
 - 游客下单请填写 **11 位以上联系方式（建议手机号）**，防止卡密被撞库扫走；建议注册账号后下单。
 - 各商品质保周期以商品标题及详情页说明为准，收到后请**第一时间登录验证**。
 
@@ -85,7 +85,7 @@
 
 ### 更多 Google AI Pro / Ultra 套餐怎么选？
 
-可以查看完整谷歌分组攻略：[gemini-pro-china](https://github.com/jsnjcm/gemini-pro-china)。
+可以查看完整谷歌分组攻略：[Google AI Pro / Gemini Pro 国内购买全攻略](https://github.com/jsnjcm/gemini-pro-china)。
 
 ## 下单前 60 秒核对清单
 
