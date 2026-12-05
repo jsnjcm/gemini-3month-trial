@@ -96,8 +96,9 @@
 
 👉 [立即下单 Gemini 代开 3 个月（¥20.90 一杯奶茶钱试错）](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial) · [查看 mChen AI 军火库全部商品](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3month-trial)
 
-### 🔍 相关搜索关键词
-> `gemini体验` `Gemini 体验` `反重力体验` `谷歌反重力体验` `antigravity 体验` `Antigravity体验` `gemini免费` `Gemini 免费` `gemini免费试用` `反重力免费` `antigravity 免费` `谷歌反重力免费` `gemini学生价` `gemini学生价格` `gemini学生优惠` `反重力学生价` `antigravity 学生价` `gemini 3个月` `gemini 代开 3个月` `gemini 代充` `吉米粒` `吉米粒代充` `吉米粒3个月` `gemini 4` `gemini4` `gemini 4 neon` `gemini 4 carbon` `gemini 4 hydrogen` `claude orchestrator` `反重力` `antigravity` `20.9 gemini 3个月` `一杯奶茶钱体验gemini` `mchenhub.me`
+### 适用场景与常见需求说明
+
+本指南面向希望以低试错成本完成 **Gemini 体验**、**谷歌反重力（Antigravity）体验** 的国内开发者与个人用户，覆盖 **Gemini 4（Neon / Carbon / Hydrogen）** 实测、**Claude Orchestrator** 多模型代码编排，以及对 **Gemini 免费试用**、**学生教育优惠** 与 **¥20.90 三个月代开体验档**（吉米粒 3 个月代充）进行对比选型的场景。
 
 ## 相关分组导航
 
