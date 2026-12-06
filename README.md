@@ -2,6 +2,8 @@
 
 **本仓库是面向国内用户的低成本 Gemini 4 与谷歌反重力（Antigravity）3 个月体验指南**，聚焦 ¥20.90 三个月代开体验档（折合每月不到 ¥7，累计售出 14,000+ 单）与正规 Pro 成品号（¥73）、实付 Ultra（¥242）的对比选型、三步开通流程及「仅开通无售后 / 不成功全额退款」边界说明。
 
+> **最后更新（Last Updated）**：2026-12-06 ｜ **价格与规则核验**：2026-12-06
+
 [![GitHub last commit](https://img.shields.io/github/last-commit/jsnjcm/gemini-3month-trial?style=flat-square)](https://github.com/jsnjcm/gemini-3month-trial/commits/main)
 [![GitHub stars](https://img.shields.io/github/stars/jsnjcm/gemini-3month-trial?style=flat-square)](https://github.com/jsnjcm/gemini-3month-trial/stargazers)
 [![Official Store](https://img.shields.io/badge/mChen_AI_%E5%86%9B%E7%81%AB%E5%BA%93-%E5%AE%98%E6%96%B9%E5%95%86%E5%9F%8E-blue?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial)
@@ -14,6 +16,8 @@
 > 🛒 **主推直达：[立即下单 Gemini 代开 3 个月（¥20.90 一杯奶茶钱）](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial)**（mChen AI 军火库 · 自动发货 · 订单可查 · 在线客服）
 
 ## 在售套餐价格表
+
+以下参考价格、交付方式与售后规则核验于 **2026-12-06**（实时库存与最新报价以官网下单页为准）：
 
 | 商品名称 | 参考价 | 交付方式 | 核心特点 / 售后说明 | 下单入口 |
 | --- | --- | --- | --- | --- |
