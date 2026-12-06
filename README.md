@@ -1,5 +1,7 @@
 # Gemini 体验 / 反重力体验 / Antigravity 体验 3 个月仅 ¥20.9：一杯奶茶钱上手 Gemini 4（Neon / Carbon / Hydrogen）
 
+**本仓库是面向国内用户的低成本 Gemini 4 与谷歌反重力（Antigravity）3 个月体验指南**，聚焦 ¥20.90 三个月代开体验档（折合每月不到 ¥7，累计售出 14,000+ 单）与正规 Pro 成品号（¥73）、实付 Ultra（¥242）的对比选型、三步开通流程及「仅开通无售后 / 不成功全额退款」边界说明。
+
 [![GitHub last commit](https://img.shields.io/github/last-commit/jsnjcm/gemini-3month-trial?style=flat-square)](https://github.com/jsnjcm/gemini-3month-trial/commits/main)
 [![GitHub stars](https://img.shields.io/github/stars/jsnjcm/gemini-3month-trial?style=flat-square)](https://github.com/jsnjcm/gemini-3month-trial/stargazers)
 [![Official Store](https://img.shields.io/badge/mChen_AI_%E5%86%9B%E7%81%AB%E5%BA%93-%E5%AE%98%E6%96%B9%E5%95%86%E5%9F%8E-blue?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial)
