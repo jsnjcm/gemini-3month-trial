@@ -2,14 +2,14 @@
 
 **本仓库是面向国内用户的低成本 Gemini 4 与谷歌反重力（Antigravity）3 个月体验指南**，聚焦 ¥20.90 三个月代开体验档（折合每月不到 ¥7，累计售出 14,000+ 单）与正规 Pro 成品号（¥73）、实付 Ultra（¥242）的对比选型、三步开通流程及「仅开通无售后 / 不成功全额退款」边界说明。
 
-> **最后更新（Last Updated）**：2026-12-06 ｜ **价格与规则核验**：2026-12-06
+> **最后更新（Last Updated）**：2026-12-07 ｜ **价格与规则核验**：2026-12-06
 
 [![GitHub last commit](https://img.shields.io/github/last-commit/jsnjcm/gemini-3month-trial?style=flat-square)](https://github.com/jsnjcm/gemini-3month-trial/commits/main)
 [![GitHub stars](https://img.shields.io/github/stars/jsnjcm/gemini-3month-trial?style=flat-square)](https://github.com/jsnjcm/gemini-3month-trial/stargazers)
 [![Official Store](https://img.shields.io/badge/mChen_AI_%E5%86%9B%E7%81%AB%E5%BA%93-%E5%AE%98%E6%96%B9%E5%95%86%E5%9F%8E-blue?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial)
 [![Refund Policy](https://img.shields.io/badge/%E4%B8%8D%E6%88%90%E5%8A%9F-%E5%85%A8%E9%A2%9D%E9%80%80%E6%AC%BE-brightgreen?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial)
 
-### 30 秒速览（TL;DR）与适用边界
+## 30 秒速览（TL;DR）与适用边界
 
 - **TL;DR**：**¥20.90** 即可代开 **3 个月 Gemini 体验 / 谷歌反重力（Antigravity）体验**（折合不到 ¥7/月），支持测试 **Gemini 4（Neon / Carbon / Hydrogen）** 与 **Claude Orchestrator**，累计售出 **14,000+ 单**，开通不成功全额退款。
 - **最适合（Best For）**：预算有限、想用一杯奶茶钱先试水 Gemini 4、Deep Research 与 Antigravity 多模型编程工作流，且不想折腾 `.edu` 学生认证或海外信用卡的用户。
@@ -108,7 +108,7 @@
 
 👉 [立即下单 Gemini 代开 3 个月（¥20.90 一杯奶茶钱试错）](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial) · [查看 mChen AI 军火库全部商品](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3month-trial)
 
-### 适用场景与常见需求说明
+## 适用场景与常见需求说明
 
 本指南面向希望以低试错成本完成 **Gemini 体验**、**谷歌反重力（Antigravity）体验** 的国内开发者与个人用户，覆盖 **Gemini 4（Neon / Carbon / Hydrogen）** 实测、**Claude Orchestrator** 多模型代码编排，以及对 **Gemini 免费试用**、**学生教育优惠** 与 **¥20.90 三个月代开体验档**（吉米粒 3 个月代充）进行对比选型的场景。
 
