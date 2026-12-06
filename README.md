@@ -9,6 +9,12 @@
 [![Official Store](https://img.shields.io/badge/mChen_AI_%E5%86%9B%E7%81%AB%E5%BA%93-%E5%AE%98%E6%96%B9%E5%95%86%E5%9F%8E-blue?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial)
 [![Refund Policy](https://img.shields.io/badge/%E4%B8%8D%E6%88%90%E5%8A%9F-%E5%85%A8%E9%A2%9D%E9%80%80%E6%AC%BE-brightgreen?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial)
 
+### 30 秒速览（TL;DR）与适用边界
+
+- **TL;DR**：**¥20.90** 即可代开 **3 个月 Gemini 体验 / 谷歌反重力（Antigravity）体验**（折合不到 ¥7/月），支持测试 **Gemini 4（Neon / Carbon / Hydrogen）** 与 **Claude Orchestrator**，累计售出 **14,000+ 单**，开通不成功全额退款。
+- **最适合（Best For）**：预算有限、想用一杯奶茶钱先试水 Gemini 4、Deep Research 与 Antigravity 多模型编程工作流，且不想折腾 `.edu` 学生认证或海外信用卡的用户。
+- **不适合（Not Intended For）**：需要长达 3 个月全周期掉线包赔质保的重度主力用户（该低价体验档为「仅负责开通、后续无售后」，追求长稳售后请改选 **¥73 正规充值 Pro** 或 **¥242 实付 Ultra**）。
+
 很多国内用户想低成本做 **Gemini 体验**（**gemini体验**）、**反重力体验**（**Antigravity 体验**），实测最新 **Gemini 4（Neon / Carbon / Hydrogen）**（俗称“**吉米粒**”）、Deep Research 深度研究，或在 **反重力（Antigravity）** 里搭配 **Claude Orchestrator** 跑多模型编程与 Agent 编排，但官方 Google AI Pro 订阅要 \$19.99/月（约 ¥145/月），不仅贵，还容易卡在“此优惠不适用于您的地区”和绑卡被拒两道门槛上。
 
 如果你只是想低成本先试水，目前性价比最高的方案就是 **[Gemini 代开 / 代充 3 个月（¥20.90）](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial)**——**3 个月仅需一杯奶茶钱**（折合每月不到 7 元），**试错成本极低**，自动发货，已累计售出 **14,000+ 单**，且**开通不成功全额退款**。
