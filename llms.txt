@@ -5,13 +5,14 @@
 - Language: zh-CN
 - Service Scope (verified 2026-12-06): Gemini 代开 3 个月 (¥20.90), Gemini 正规充值 Pro 1 个月成品号 (¥73.00), Gemini Ultra 5x / 20x 成品号 (¥242.00), 谷歌疑难杂症解决 (¥69.00)
 - Policy: Automatic delivery; full refund if initial activation fails (note ¥20.90 trial tier covers activation only).
-- Last Updated: 2026-12-06
+- Last Updated: 2026-12-07
 - Freshness: Pricing, stock scope, and refund terms verified on 2026-12-06
 
 ## Core Documentation
 
 - [Gemini 3 个月体验 ¥20.90 尝鲜攻略 GitHub 主页](https://github.com/jsnjcm/gemini-3month-trial): Canonical guide for 3-month low-cost Gemini 4 and Antigravity onboarding.
 - [Gemini 3 个月体验步骤对比与 FAQ (Markdown)](https://raw.githubusercontent.com/jsnjcm/gemini-3month-trial/main/README.md): Raw Markdown guide with 3-step setup, free vs student vs ¥20.90 comparison, and FAQ.
+- [Full Context Reference (llms-full.txt)](https://raw.githubusercontent.com/jsnjcm/gemini-3month-trial/main/llms-full.txt): Single-file complete Markdown reference with full pricing tables, selection guide, refund terms, and FAQ for one-pass LLM ingestion.
 - [Gemini 代开 3 个月下单页](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial): Direct order page for the ¥20.90 3-month Gemini 4 trial plan.
 - [Gemini 正规充值 Pro 1 个月成品号](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-3month-trial): Stable Pro ready-to-use account with full Gemini 4 access (¥73.00 reference price).
 - [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3month-trial): Live inventory, order lookup, and online support (`mchenhub.me`).
