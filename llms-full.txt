@@ -123,6 +123,14 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 可以查看完整谷歌分组攻略：[Google AI Pro / Gemini Pro 国内购买全攻略](https://github.com/jsnjcm/gemini-pro-china)。
 
+### 提示 "此优惠不适用于您的地区" 或 "This offer is not available" 怎么办？
+
+Google AI Pro 官网试用页面出现 `"此优惠不适用于您的地区"` 或 `"This offer is not available"`，说明当前 Google 账号归属地为中国大陆或代理节点未切至支持地区。建议改用 **Gemini 代开 3 个月体验档（¥20.90）** 免去自行绑卡与地区认证门槛，开通不成功全额退款。
+
+### 打开 Gemini 或 Antigravity 遇到首登扫码卡住或 "Something went wrong" 怎么处理？
+
+登录 Google 账号或谷歌反重力（Antigravity）遇到首登风控扫码失败、页面报错 `"Something went wrong"` 时，先切换干净的美区静态住宅 IP 并开启全局模式；若仍卡在手机扫码验证，可直接下单 **谷歌疑难杂症解决服务（¥69.00）** 由专人协助完成首登与反重力扫码。
+
 ## 下单前 60 秒核对清单
 
 - **网络环境**：是否已有稳定干净的代理节点？没有的话建议先准备好网络环境再下单。
