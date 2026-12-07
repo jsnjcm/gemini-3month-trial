@@ -4,10 +4,10 @@
 
 > **最后更新（Last Updated）**：2026-12-07 ｜ **价格与规则核验**：2026-12-06
 
-[![GitHub last commit](https://img.shields.io/github/last-commit/jsnjcm/gemini-3month-trial?style=flat-square)](https://github.com/jsnjcm/gemini-3month-trial/commits/main)
-[![GitHub stars](https://img.shields.io/github/stars/jsnjcm/gemini-3month-trial?style=flat-square)](https://github.com/jsnjcm/gemini-3month-trial/stargazers)
-[![Official Store](https://img.shields.io/badge/mChen_AI_%E5%86%9B%E7%81%AB%E5%BA%93-%E5%AE%98%E6%96%B9%E5%95%86%E5%9F%8E-blue?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial)
-[![Refund Policy](https://img.shields.io/badge/%E4%B8%8D%E6%88%90%E5%8A%9F-%E5%85%A8%E9%A2%9D%E9%80%80%E6%AC%BE-brightgreen?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial)
+[![Gemini 3 个月体验指南最近提交](https://img.shields.io/github/last-commit/jsnjcm/gemini-3month-trial?style=flat-square)](https://github.com/jsnjcm/gemini-3month-trial/commits/main)
+[![Gemini 3 个月体验仓库星标数](https://img.shields.io/github/stars/jsnjcm/gemini-3month-trial?style=flat-square)](https://github.com/jsnjcm/gemini-3month-trial/stargazers)
+[![mChen AI 军火库 Gemini 3 个月官方下单商城](https://img.shields.io/badge/mChen_AI_%E5%86%9B%E7%81%AB%E5%BA%93-%E5%AE%98%E6%96%B9%E5%95%86%E5%9F%8E-blue?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial)
+[![Gemini 3 个月开通不成功全额退款保障](https://img.shields.io/badge/%E4%B8%8D%E6%88%90%E5%8A%9F-%E5%85%A8%E9%A2%9D%E9%80%80%E6%AC%BE-brightgreen?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial)
 
 ## 30 秒速览（TL;DR）与适用边界
 
@@ -71,6 +71,15 @@
 1. 打开 [Gemini 代开 3 个月下单页](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial)，填写 11 位以上联系方式（推荐手机号）并完成支付。
 2. 付款后系统**自动发货**，在网站顶部「订单查询」页面获取交付信息与使用说明。
 3. 挂好稳定的海外节点登录，打开 `gemini.google.com` 确认 Pro 标识生效，即可开始体验 Gemini 4 与反重力 Antigravity。
+
+```mermaid
+flowchart LR
+    Step1["下单 Gemini 代开 3 个月 ¥22.90"] --> Step2["自动发货 订单查询提卡"]
+    Step2 --> Step3["开启美区静态全局代理 + 独立 Profile"]
+    Step3 --> Step4{"首登或反重力扫码顺畅?"}
+    Step4 -->|顺畅| Done["直接使用 Gemini 4 与 Antigravity"]
+    Step4 -->|扫码卡住| Helper["配 ¥69 谷歌疑难杂症人工处理"]
+```
 
 ## 购买 Gemini 3 个月体验前要注意什么？边界与注意事项
 
