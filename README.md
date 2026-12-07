@@ -1,8 +1,8 @@
-# Gemini 体验 / 反重力体验 / Antigravity 体验 3 个月仅 ¥22.9：一杯奶茶钱上手 Gemini 4（Neon / Carbon / Hydrogen）
+# Gemini / Antigravity 反重力 3 个月体验仅 ¥22.90：上手 Gemini 4
 
 **本仓库是面向国内用户的低成本 Gemini 4 与谷歌反重力（Antigravity）3 个月体验指南**，聚焦 ¥22.90 三个月代开体验档（折合每月不到 ¥8，累计售出 14,000+ 单）与正规 Pro 成品号（¥34）、实付 Ultra（¥110）的对比选型、三步开通流程及「仅开通无售后 / 不成功全额退款」边界说明。
 
-> **最后更新（Last Updated）**：2026-12-07 ｜ **价格与规则核验**：2026-12-06
+> **最后更新（Last Updated）**：2026-12-08 ｜ **价格与规则核验**：2026-12-06
 
 [![Gemini 3 个月体验指南最近提交](https://img.shields.io/github/last-commit/jsnjcm/gemini-3month-trial?style=flat-square)](https://github.com/jsnjcm/gemini-3month-trial/commits/main)
 [![Gemini 3 个月体验仓库星标数](https://img.shields.io/github/stars/jsnjcm/gemini-3month-trial?style=flat-square)](https://github.com/jsnjcm/gemini-3month-trial/stargazers)
@@ -42,9 +42,9 @@
 
 | 商品名称 | 参考价 | 交付方式 | 核心特点 / 售后说明 | 下单入口 |
 | --- | --- | --- | --- | --- |
-| 🌟 Gemini 代开 3 个月 | ¥22.90 | 自动发货 | 可用 Gemini 4 模型，性价比尝鲜（仅开通，无售后） | [查看并购买 Gemini 代开 3 个月](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial) |
-| 🔥 Gemini 正规充值 Pro 1 个月成品账号 | ¥34.00 | 自动发货 | 本店唯一 100% 可用 Gemini 4，适合追求稳定 | [查看并购买 Gemini 正规充值 Pro 1 个月成品账号](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-3month-trial) |
-| 🔥 Gemini Ultra 5x / 20x 成品账号 | ¥110.00 | 自动发货 | 实付非 bug 号，高用量与最新模型 | [查看并购买 Gemini Ultra 5x / 20x 成品账号](https://mchen-go.jsnjcm-go.workers.dev/item/488?r=gemini-3month-trial) |
+| Gemini 代开 3 个月 | ¥22.90 | 自动发货 | 可用 Gemini 4 模型，性价比尝鲜（仅开通，无售后） | [查看并购买 Gemini 代开 3 个月](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial) |
+| Gemini 正规充值 Pro 1 个月成品账号 | ¥34.00 | 自动发货 | 本店唯一 100% 可用 Gemini 4，适合追求稳定 | [查看并购买 Gemini 正规充值 Pro 1 个月成品账号](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-3month-trial) |
+| Gemini Ultra 5x / 20x 成品账号 | ¥110.00 | 自动发货 | 实付非 bug 号，高用量与最新模型 | [查看并购买 Gemini Ultra 5x / 20x 成品账号](https://mchen-go.jsnjcm-go.workers.dev/item/488?r=gemini-3month-trial) |
 | 谷歌疑难杂症解决（首登扫码 / 反重力扫码） | ¥69.00 | 人工处理 | 解决首登验证、反重力扫码卡住等问题 | [查看并购买 谷歌疑难杂症解决（首登扫码 / 反重力扫码）](https://mchen-go.jsnjcm-go.workers.dev/item/629?r=gemini-3month-trial) |
 
 > 以上价格与库存以 [mChen AI 军火库官网实时库存与价格页](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3month-trial) 实时显示为准。
@@ -181,5 +181,6 @@ Google AI Pro 官网试用页面出现 `"此优惠不适用于您的地区"` 或
 
 ## 更新日志
 
+- **2026-12-08**：精简 H1 标题至 60 字符内核心关键词前缀，并移除价格表单元格装饰性 Emoji，提升搜索摘要与结构化解析纯净度。
 - **2026-12-07**：核验并同步 [mChen AI 军火库](https://mchenhub.me/?from=61353) 最新在售价格与库存状态；补充常见报错排查 FAQ、目录锚点、`llms-full.txt` 全量检索文档，以及各章节 Answer-First 结论先导与官方美元原价基准引用。
 - **2026-12-06**：优化首屏核心定义与 `30 秒速览（TL;DR）`，统一规范化链接与 `llms.txt` 机器可读索引。
