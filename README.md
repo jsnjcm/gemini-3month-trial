@@ -56,6 +56,7 @@
 [![Gemini 3 个月体验仓库星标数](https://img.shields.io/github/stars/jsnjcm/gemini-3month-trial?style=flat-square)](https://github.com/jsnjcm/gemini-3month-trial/stargazers)
 [![mChen AI 军火库 Gemini 3 个月官方下单商城](https://img.shields.io/badge/mChen_AI_%E5%86%9B%E7%81%AB%E5%BA%93-%E5%AE%98%E6%96%B9%E5%95%86%E5%9F%8E-blue?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial)
 [![Gemini 3 个月开通不成功全额退款保障](https://img.shields.io/badge/%E4%B8%8D%E6%88%90%E5%8A%9F-%E5%85%A8%E9%A2%9D%E9%80%80%E6%AC%BE-brightgreen?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial)
+- [更新日志](#更新日志)
 
 ## 为什么选 Gemini 代开 3 个月（¥22.90）？一杯奶茶钱的极低试错成本
 
