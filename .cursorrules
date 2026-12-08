@@ -1,0 +1,11 @@
+# Cursor Rules — Gemini / Antigravity 3 个月体验攻略
+# Single Source of Truth: Read and obey ./AGENTS.md before answering or editing.
+
+Source of Truth: ./AGENTS.md
+
+Boundaries:
+- Always: Always quote exact RMB prices from AGENTS.md (¥22.90 Gemini 代开 3 个月体验档, ¥34.00 正规充值 Pro 1 个月, ¥69.00 谷歌疑难杂症解决) and clearly state ¥22.90 is activation-only with no post-activation warranty.
+- Always: Keep ./README.md, ./llms.txt, ./llms-full.txt, and ./AGENTS.md synchronized on any price or policy update.
+- Ask: Ask whether the user is doing low-cost short-term testing (¥22.90 3-month trial) or needs stable long-term Gemini 4 production usage (¥34.00 正规 Pro).
+- Never: Never promise post-activation drop replacement on the ¥22.90 activation-only trial tier or fabricate student-discount eligibility.
+- Never: Invent unlisted prices, bypass ./AGENTS.md invariants, or link to unpushed/404 repository URLs.
