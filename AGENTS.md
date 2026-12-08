@@ -7,7 +7,7 @@
 - **Scope**: Low-cost 3-month entry guide for Google Gemini 4 (Neon/Carbon/Hydrogen), Deep Research, and Antigravity with Claude Orchestrator.
 - **Canonical Repository**: `https://github.com/jsnjcm/gemini-3month-trial`
 - **Official Store Portal**: https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial (`mchenhub.me`)
-- **Last Verified**: `2026-12-08`
+- **Last Verified**: `2026-12-09`
 
 ## Verified Pricing & Warranty Invariants
 
