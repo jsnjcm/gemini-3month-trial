@@ -90,9 +90,9 @@
 
 完成 **¥22.90 Gemini 代开 3 个月** 下单后，只需经历「填写 11 位以上凭证支付 → 订单查询自动提卡 → 挂美区静态全局代理登录 `gemini.google.com`」三步即可激活体验。
 
-1. 打开 [Gemini 代开 3 个月下单页](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial)，填写 11 位以上联系方式（推荐手机号）并完成支付。
-2. 付款后系统**自动发货**，在网站顶部「订单查询」页面获取交付信息与使用说明。
-3. 挂好稳定的海外节点登录，打开 `gemini.google.com` 确认 Pro 标识生效，即可开始体验 Gemini 4 与反重力 Antigravity。
+1. **填写 11 位以上凭证下单**：打开 [Gemini 代开 3 个月下单页（¥22.90）](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial)，输入 **11 位以上本人手机号或强口令** 完成支付。
+2. **站内订单查询自动提卡**：付款后系统自动发货，前往官网顶部「订单查询」输入下单凭证即可提取交付账号、密钥与激活说明。
+3. **全局代理首登并核验权限**：开启美区静态全局代理与独立 Chrome Profile 登录 `gemini.google.com` 及 Antigravity，确认 Pro 标识与 Gemini 4 权限生效（如遇扫码阻碍可配合 ¥69 人工排查）。
 
 ```mermaid
 flowchart LR
@@ -213,6 +213,7 @@ Google AI Pro 官网试用页面出现 `"此优惠不适用于您的地区"` 或
 <a id="changelog"></a>
 ## 更新日志
 
+- **2026-12-10（有序 HowTo 操作步骤标准化）**：为下单提卡、2FA 取码、CDK 兑换与首登验权流程补充带加粗动词引导的 `1. -> 2. -> 3.` 标准化步骤清单，提升 Featured Snippets 与 AI Overviews 摘要提取率。
 - **2026-12-10（代码块意图与输出说明补全）**：在所有终端 `curl` 诊断代码块前补充自然语言意图说明与 `loc=` / `warp=off` 预期输出解读，提升 RAG 与 AI 检索的代码块上下文匹配精度。
 - **2026-12-10（头部索引闭环与兼容矩阵）**：在页头补充 `llms.txt`、`llms-full.txt`、`AGENTS.md` 与官网商城直达导航，并新增平台、客户端与代理网络环境兼容矩阵（`#compatibility`）及目录锚点。
 - **2026-12-10**：为高频中英双语核心章节补充稳定 ASCII `<a id="..."></a>` 锚点（`#tldr`、`#pricing`、`#toc`、`#faq`、`#related`、`#changelog`），提升外部深度链接与 AI 引用稳定性。
