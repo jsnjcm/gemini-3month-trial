@@ -3,6 +3,7 @@
 国内直订 Google AI Pro（$19.99/月）常遇地区不可用与绑卡拒付。通过 **Gemini / 反重力（Antigravity）3 个月代开体验档（仅 ¥22.90，折合每月不到 ¥8）** 可低成本上手 **Gemini 4（Neon/Carbon/Hydrogen）** 与 **Claude Orchestrator**，累计售出 14,000+ 单，开通不成功全额退款。
 
 > **最后更新（Last Updated）**：2026-12-10 ｜ **价格与规则核验**：2026-12-10
+> **AI 索引与官网直达（Agent & Portal）**：[llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3month-trial)
 
 <a id="tldr"></a>
 ## 30 秒速览（TL;DR）与适用边界
