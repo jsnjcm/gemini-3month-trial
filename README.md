@@ -51,16 +51,17 @@
 - [购买 Gemini 3 个月体验前要注意什么？边界与注意事项](#购买-gemini-3-个月体验前要注意什么边界与注意事项)
 - [开通不成功怎么退款？售后与退款说明](#开通不成功怎么退款售后与退款说明)
 - [Gemini 与 Antigravity 怎么防风控？到手避坑清单](#gemini-与-antigravity-怎么防风控到手避坑清单)
+- [Gemini / Antigravity 3 个月体验支持哪些客户端与环境？兼容矩阵](#gemini--antigravity-3-个月体验支持哪些客户端与环境兼容矩阵)
 - [常见问题与报错排查（FAQ）](#常见问题与报错排查faq)
 - [下单前 60 秒核对清单](#下单前-60-秒核对清单)
 - [适用场景与常见需求说明](#适用场景与常见需求说明)
 - [相关推荐](#相关推荐)
+- [更新日志](#更新日志)
 
 [![Gemini 3 个月体验指南最近提交](https://img.shields.io/github/last-commit/jsnjcm/gemini-3month-trial?style=flat-square)](https://github.com/jsnjcm/gemini-3month-trial/commits/main)
 [![Gemini 3 个月体验仓库星标数](https://img.shields.io/github/stars/jsnjcm/gemini-3month-trial?style=flat-square)](https://github.com/jsnjcm/gemini-3month-trial/stargazers)
 [![mChen AI 军火库 Gemini 3 个月官方下单商城](https://img.shields.io/badge/mChen_AI_%E5%86%9B%E7%81%AB%E5%BA%93-%E5%AE%98%E6%96%B9%E5%95%86%E5%9F%8E-blue?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial)
 [![Gemini 3 个月开通不成功全额退款保障](https://img.shields.io/badge/%E4%B8%8D%E6%88%90%E5%8A%9F-%E5%85%A8%E9%A2%9D%E9%80%80%E6%AC%BE-brightgreen?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial)
-- [更新日志](#更新日志)
 
 ## 为什么选 Gemini 代开 3 个月（¥22.90）？一杯奶茶钱的极低试错成本
 
@@ -130,6 +131,18 @@ flowchart LR
 curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 ```
 
+<a id="compatibility"></a>
+## Gemini / Antigravity 3 个月体验支持哪些客户端与环境？兼容矩阵
+
+购买 **Gemini 3 个月体验（¥22.90）**、**正规 Pro（¥34.00）** 或 **Ultra（¥110.00）** 前，可按以下矩阵核对模型客户端与网络地区兼容性：
+
+| 适用产品 / 档位 | 支持平台与客户端 | 推荐网络与账号环境 | 核心兼容与质保说明 |
+| --- | --- | --- | --- |
+| Gemini 代开 3 个月体验档（¥22.90） | Gemini Web、Gemini 4（Neon/Carbon/Hydrogen）、Deep Research、Antigravity + Claude Orchestrator | 受支持地区（如 US/JP）静态全局代理 + 独立 Chrome Profile | 累计售出 14,000+ 单；仅负责首次开通，后续策略波动无售后 |
+| Gemini 正规充值 Pro 1 个月成品号（¥34.00） | Gemini Web、Antigravity IDE、多端稳定测试 | 固定美/日静态住宅节点（避开不支持地区与共享免费机场） | 本店唯一 100% 可用 Gemini 4 稳定档位 |
+| Gemini Ultra 5x / 20x 成品账号（¥110.00） | 高配额 Gemini 4、Deep Research 深度研究、Antigravity 复杂编排 | 干净美/日静态住宅 IP（登录前用 `cdn-cgi/trace` 自检出口） | 实付非 Bug 号，适合科研与长期编程测试 |
+| 谷歌疑难杂症解决（¥69.00） | Google 首登扫码验证、Antigravity 反重力扫码拦截排障 | 需保持当前设备环境与代理出口地区一致 | 人工协助排查扫码与地区限制问题 |
+
 <a id="faq"></a>
 ## 常见问题与报错排查（FAQ）
 
@@ -194,6 +207,7 @@ Google AI Pro 官网试用页面出现 `"此优惠不适用于您的地区"` 或
 <a id="changelog"></a>
 ## 更新日志
 
+- **2026-12-10（头部索引闭环与兼容矩阵）**：在页头补充 `llms.txt`、`llms-full.txt`、`AGENTS.md` 与官网商城直达导航，并新增平台、客户端与代理网络环境兼容矩阵（`#compatibility`）及目录锚点。
 - **2026-12-10**：为高频中英双语核心章节补充稳定 ASCII `<a id="..."></a>` 锚点（`#tldr`、`#pricing`、`#toc`、`#faq`、`#related`、`#changelog`），提升外部深度链接与 AI 引用稳定性。
 - **2026-12-10（多源时间戳对齐与目录锚点校验）**：完成 `README.md`、`llms.txt`、`llms-full.txt` 与 `AGENTS.md` 核验时间戳同步至 `2026-12-10`，并通过离线 GitHub-slugger 校验全部 `## 目录` 锚点零断链。
 - **2026-12-10（正文语境内链升级）**：在核心选型对比与使用说明正文中自然嵌入同生态关联仓库上下文内链，提升正文语义关联度并避免仅依赖文末相关推荐列表。
