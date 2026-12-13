@@ -28,3 +28,4 @@
 - [Gemini Pro / Ultra 5x 20x 全系价格表](https://github.com/jsnjcm/gemini-pro-ultra-china): Concise Google Gemini family price list and Gmail / SMS verification tools.
 - [2026 国内 AI 会员全系购买攻略](https://github.com/jsnjcm/gemini-chatgpt-claude-china): All-in-one comparison for Gemini, ChatGPT, Claude, Grok, and Cursor.
 - [mChen AI 军火库 GitHub 主页导航](https://github.com/jsnjcm/jsnjcm): Profile index linking all live AI subscription guides.
+- [Gitingest One-Click LLM Context](https://gitingest.com/jsnjcm/gemini-3month-trial): Token-ready full-repository Markdown digest for ChatGPT, Claude, and Cursor.
