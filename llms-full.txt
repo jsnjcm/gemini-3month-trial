@@ -36,9 +36,9 @@
 | 商品名称 | 参考价 | 交付方式 | 核心特点 / 售后说明 | 下单入口 |
 | --- | --- | --- | --- | --- |
 | Gemini 代开 3 个月 | ¥22.90 | 自动发货 | 可用 Gemini 4 模型，性价比尝鲜（仅开通，无售后） | [查看并购买 Gemini 代开 3 个月](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial) |
-| Gemini 正规充值 Pro 1 个月成品账号 | ¥34.00 | 自动发货 | 本店唯一 100% 可用 Gemini 4，适合追求稳定 | [查看并购买 Gemini 正规充值 Pro 1 个月成品账号](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-3month-trial) |
-| Gemini Ultra 5x / 20x 成品账号 | ¥110.00 | 自动发货 | 实付非 bug 号，高用量与最新模型 | [查看并购买 Gemini Ultra 5x / 20x 成品账号](https://mchen-go.jsnjcm-go.workers.dev/item/488?r=gemini-3month-trial) |
-| 谷歌疑难杂症解决（首登扫码 / 反重力扫码） | ¥69.00 | 人工处理 | 解决首登验证、反重力扫码卡住等问题 | [查看并购买 谷歌疑难杂症解决（首登扫码 / 反重力扫码）](https://mchen-go.jsnjcm-go.workers.dev/item/629?r=gemini-3month-trial) |
+| Gemini 正规充值 Pro 1 个月成品账号 | ¥54.00 | 自动发货 | 本店唯一 100% 可用 Gemini 4，适合追求稳定 | [查看并购买 Gemini 正规充值 Pro 1 个月成品账号](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-3month-trial) |
+| Gemini Ultra 5x / 20x 成品账号 | ¥366.00 | 自动发货 | 实付非 bug 号，高用量与最新模型 | [查看并购买 Gemini Ultra 5x / 20x 成品账号](https://mchen-go.jsnjcm-go.workers.dev/item/488?r=gemini-3month-trial) |
+| 谷歌疑难杂症解决（首登扫码 / 反重力扫码） | ¥44.50 | 人工处理 | 解决首登验证、反重力扫码卡住等问题 | [查看并购买 谷歌疑难杂症解决（首登扫码 / 反重力扫码）](https://mchen-go.jsnjcm-go.workers.dev/item/629?r=gemini-3month-trial) |
 
 > 以上价格与库存以 [mChen AI 军火库官网实时库存与价格页](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3month-trial) 实时显示为准。
 
@@ -75,8 +75,8 @@
 | --- | --- | --- |
 | 想花**一杯奶茶钱**尝鲜 **Gemini 4（Neon / Carbon / Hydrogen）** / 吉米粒代充 / Deep Research | **[Gemini 代开 3 个月（¥22.90）](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial)** | 3 个月只要 ¥22.90，均价不到 ¥8/月，具有极高性价比与极低试错成本 |
 | 想在 **反重力（Antigravity）** 里搭配 **Claude Orchestrator** 测试多模型代码编排 | **[先买 ¥22.90 3 个月试水](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial)** | 先用一杯奶茶钱验证工作流，顺手后再决定是否升级长期档 |
-| 需要长期稳定主力使用、要有明确售后保障 | [Gemini 正规充值 Pro 1 个月成品号（¥34）](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-3month-trial) | 正规付费充值，稳定性更高 |
-| 遇到账号首登扫码或反重力登录报错 | [谷歌疑难杂症解决（¥69）](https://mchen-go.jsnjcm-go.workers.dev/item/629?r=gemini-3month-trial) | 专人协助排查处理 |
+| 需要长期稳定主力使用、要有明确售后保障 | [Gemini 正规充值 Pro 1 个月成品号（¥54）](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-3month-trial) | 正规付费充值，稳定性更高 |
+| 遇到账号首登扫码或反重力登录报错 | [谷歌疑难杂症解决（¥44.50）](https://mchen-go.jsnjcm-go.workers.dev/item/629?r=gemini-3month-trial) | 专人协助排查处理 |
 
 ## Gemini 免费版、学生价与 3 个月体验档怎么选？
 
