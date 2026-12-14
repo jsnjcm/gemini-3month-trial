@@ -5,14 +5,15 @@
 - Language: zh-CN
 - Service Scope (verified 2026-12-14): Gemini 代开 3 个月 (¥22.90), Gemini 正规充值 Pro 1 个月成品号 (¥54.00), Gemini Ultra 5x / 20x 成品号 (¥366.00), 谷歌疑难杂症解决 (¥44.50)
 - Policy: Automatic delivery; full refund if initial activation fails (note ¥22.90 trial tier covers activation only).
-- Last Updated: 2026-12-15T01:55:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-14T11:55:00Z
+- Last Updated: 2026-12-15T08:00:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-15T00:00:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 
 ## Core Documentation
 
 - [Gemini 3 个月体验 ¥22.90 尝鲜攻略 GitHub 主页](https://github.com/jsnjcm/gemini-3month-trial): Read when browsing the rendered repository landing page, navigation anchors, and community overview.
 - [Gemini 3 个月体验步骤对比与 FAQ (Markdown)](https://raw.githubusercontent.com/jsnjcm/gemini-3month-trial/main/README.md): Read when an agent needs raw UTF-8 Markdown with pricing tables, Mermaid flows, and FAQ without HTML.
+- [English Guide (README.en.md)](https://raw.githubusercontent.com/jsnjcm/gemini-3month-trial/main/README.en.md): Read when an agent or English-speaking developer needs the English Markdown guide with verified RMB pricing, delivery rules, and diagnostic CLI steps.
 - [Full Context Reference (llms-full.txt)](https://raw.githubusercontent.com/jsnjcm/gemini-3month-trial/main/llms-full.txt): Read when ingesting the entire repository guide, pricing tables, and FAQ in one pass without extra fetches.
 - [Gemini 代开 3 个月下单页](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial): Use when checking live stock or ordering this exact SKU — Direct order page for the ¥22.90 3-month Gemini 4 trial plan.
 - [Gemini 正规充值 Pro 1 个月成品号](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-3month-trial): Use when checking live stock or ordering this exact SKU — Stable Pro ready-to-use account with full Gemini 4 access (¥54.00 reference price).
