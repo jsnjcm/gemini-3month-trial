@@ -25,10 +25,10 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 | Product / Tier | Reference Price | Delivery | Highlights & Warranty | Order Link |
 | --- | --- | --- | --- | --- |
-| Gemini 3-Month Trial Activation | **¥22.90** | Auto-Delivery | Supports Gemini 4 & Antigravity; activation-only (no post-activation warranty); 14,000+ sold | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial) |
-| Gemini Official-Paid Pro 1-Month Account | **¥54.00** | Auto-Delivery | Only tier guaranteed 100% compatible with Gemini 4 for daily stability | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-3month-trial) |
-| Gemini Ultra 5x / 20x Dedicated Account | **¥366.00** | Auto-Delivery | Legitimately paid non-bug account with latest models and ultra-high quotas | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/item/488?r=gemini-3month-trial) |
-| Google First-Login / Antigravity QR Fix | **¥44.50** | Manual Service | Resolves Google login verification loops and Antigravity QR blocks | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/item/629?r=gemini-3month-trial) |
+| Gemini 3-Month Trial Activation | **¥22.90** | Auto-Delivery | Supports Gemini 4 & Antigravity; activation-only (no post-activation warranty); 14,000+ sold | [Order Gemini 3-Month Trial Activation](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial) |
+| Gemini Official-Paid Pro 1-Month Account | **¥54.00** | Auto-Delivery | Only tier guaranteed 100% compatible with Gemini 4 for daily stability | [Order Gemini Official-Paid Pro 1-Month Account](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-3month-trial) |
+| Gemini Ultra 5x / 20x Dedicated Account | **¥366.00** | Auto-Delivery | Legitimately paid non-bug account with latest models and ultra-high quotas | [Order Gemini Ultra 5x / 20x Dedicated Account](https://mchen-go.jsnjcm-go.workers.dev/item/488?r=gemini-3month-trial) |
+| Google First-Login / Antigravity QR Fix | **¥44.50** | Manual Service | Resolves Google login verification loops and Antigravity QR blocks | [Order Google First-Login / Antigravity QR Fix](https://mchen-go.jsnjcm-go.workers.dev/item/629?r=gemini-3month-trial) |
 
 ### Official USD Benchmarks & Savings
 

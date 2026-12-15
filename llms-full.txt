@@ -82,7 +82,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 **Gemini 代开 3 个月（¥22.90）** 折合每月不到 **¥8**，无需海外信用卡或 `.edu` 邮箱即可体验 **Gemini 4（Neon / Carbon / Hydrogen）** 与 **Antigravity**，累计售出 **14,000+ 单**且开通失败全额退款。
 
-| 你的需求 | 推荐方案 | 原因 |
+| 你的需求 | 推荐方案 | 推荐理由与核心收益 |
 | --- | --- | --- |
 | 想花**一杯奶茶钱**尝鲜 **Gemini 4（Neon / Carbon / Hydrogen）** / 吉米粒代充 / Deep Research | **[Gemini 代开 3 个月（¥22.90）](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial)** | 3 个月只要 ¥22.90，均价不到 ¥8/月，折合不到 ¥8/月，支持低预算试水 |
 | 想在 **反重力（Antigravity）** 里搭配 **Claude Orchestrator** 测试多模型代码编排 | **[先买 ¥22.90 3 个月试水](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial)** | 先用一杯奶茶钱验证工作流，顺手后再决定是否升级长期档 |
