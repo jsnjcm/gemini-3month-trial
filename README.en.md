@@ -1,7 +1,7 @@
 # Google Gemini & Antigravity 3-Month Trial at ¥22.90 (Gemini 4 Ready)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-15T14:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-15T19:55:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [Gitingest](https://gitingest.com/jsnjcm/gemini-3month-trial) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3month-trial)
 
 Skip regional blocks and `.edu` verification for Google AI Pro ($19.99/mo). Activate a **3-Month Gemini & Antigravity Trial for ¥22.90** (under ¥8/month, 14,000+ orders fulfilled) to test **Gemini 4 (Neon/Carbon/Hydrogen)** and **Claude Orchestrator**, or step up to **¥54.00 Official Pro** and **¥366.00 Paid Ultra**, with a **100% full refund** if activation fails.
@@ -34,6 +34,30 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 - **Google AI Pro (Official $19.99/mo, ~¥145/mo)**: **¥22.90** covers 3 months (~95% lower entry cost); **¥54.00** official-paid Pro covers 1 month stably.
 - **Google AI Ultra (Official $249.99/mo, ~¥1,810/mo)**: **¥366.00** legit paid Ultra account saves ~80%.
+
+<a id="comparison"></a>
+## Gemini Free Tier vs Student Discount vs ¥22.90 3-Month Trial
+
+Official **Gemini Free** quotas throttle quickly and omit full **Gemini 4 / Antigravity** capacity, while the official **Student Plan** requires a `.edu` email verification that most domestic users cannot pass. The **Gemini 3-Month Trial (¥22.90, under ¥8/mo)** removes card-binding and student checks for rapid evaluation.
+
+| Option | Reference Cost | Card / `.edu` Required? | Gemini 4 & Antigravity Access | Warranty & Stability |
+| --- | --- | --- | --- | --- |
+| **Official Gemini Free / Trial** | $0 (1-mo trial requires card) | Foreign credit card required for trial | Low free quota; high rate-limiting | Card declines & region locks common |
+| **Official Gemini Student Plan** | Discounted USD | Overseas `.edu` verification required | Restricted to verified students | Difficult approval from mainland China |
+| **Gemini 3-Month Trial (This Guide)** | **¥22.90 / 3 mos** (<¥8/mo) | **None** (Alipay / WeChat) | Supports Gemini 4 & Antigravity | 14,000+ sold; activation-only (100% refund if activation fails) |
+| **Official-Paid Pro / Ultra** | **¥54.00 / ¥366.00** | **None** | Pro ¥54 is 100% Gemini 4 guaranteed; Ultra for heavy use | Full production stability vs trial tier |
+
+<a id="compatibility"></a>
+## Gemini 4 & Antigravity Compatibility Matrix
+
+Both **Gemini 4 (Neon / Carbon / Hydrogen)** and **Google Antigravity IDE** require a clean supported-region exit (`loc=US` or `loc=JP`) and consistent login IP to avoid QR verification loops.
+
+| Product / Tier | Supported Models & Clients | Recommended Network & Account Setup | Warranty & Troubleshooting Boundary |
+| --- | --- | --- | --- |
+| **Gemini 3-Month Trial (¥22.90)** | Gemini Web, Gemini 4 (Neon/Carbon/Hydrogen), Deep Research, Antigravity + Claude Orchestrator | Supported static global proxy (US/JP) + isolated Chrome profile | Activation-only warranty (no post-activation replacement for policy changes) |
+| **Official-Paid Pro 1-Month (¥54.00)** | Gemini Web, full Gemini 4, Antigravity IDE | Fixed US/JP static residential IP (no HK or free rotating nodes) | Only tier guaranteed 100% compatible with Gemini 4 daily stability |
+| **Gemini Ultra 5x/20x (¥366.00)** | High-quota Gemini 4, Deep Research, complex Antigravity orchestration | Clean US/JP static residential IP verified via `cdn-cgi/trace` | Legitimately paid non-bug account for sustained research & coding |
+| **Google / Antigravity QR Fix (¥44.50)** | First-login Google QR checks & Antigravity QR verification stalls | Keep identical device fingerprint & proxy exit during intervention | 1-on-1 manual troubleshooting for QR/region blocks |
 
 <a id="howto"></a>
 ## Quick Start: Order, Retrieve 2FA & Verify
