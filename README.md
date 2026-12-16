@@ -2,8 +2,8 @@
 
 国内直订 Google AI Pro（$19.99/月）常遇「此优惠不适用于您的地区」、海外信用卡拒付与 `.edu` 学生认证限制。通过 **Gemini / 反重力（Antigravity）3 个月代开体验档（¥22.90，折合每月不到 ¥8，累计售出 14,000+ 单）** 可低成本上手 **Gemini 4（Neon/Carbon/Hydrogen）**、Deep Research 与 **Claude Orchestrator**。文档同步对照 **¥54.00 正规 Pro（100% 可用 Gemini 4）**、**¥366.00 实付 Ultra 成品号** 与 **¥44.50 扫码排查**，并附 `cdn-cgi/trace` 代理自检。体验档**仅负责首次开通且掉了无后续售后**（开通失败 100% 全额退款），长期高频项目推荐选择正规 Pro 或 Ultra。
 
-> **最后更新（Last Updated）**：2026-12-16（`2026-12-16T08:00:00+08:00`）｜ **核验范围（Verification Scope）**：已同步核验官网商城（mchenhub.me）实时 RMB 售价、交付/退款边界与官方参考端点（HTTP 200）
-> **AI 索引与官网直达（Agent & Portal）**：[English](./README.en.md) ｜ [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest 上下文](https://gitingest.com/jsnjcm/gemini-3month-trial) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3month-trial)
+> **最后更新（Last Updated）**：2026-12-16（`2026-12-16T19:50:00+08:00`）｜ **核验范围（Verification Scope）**：已同步核验官网商城（mchenhub.me）实时 RMB 售价、交付/退款边界与官方参考端点（HTTP 200）
+> **AI 索引与官网直达（Agent & Portal）**：[English](./README.en.md) ｜ [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest 上下文](https://gitingest.com/jsnjcm/gemini-3month-trial) ｜ [GitMCP](https://gitmcp.io/jsnjcm/gemini-3month-trial) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/gemini-3month-trial) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3month-trial)
 > **语言 / Language**：**简体中文（主文档）** ｜ [English Guide (README.en.md)](./README.en.md)
 
 <a id="tldr"></a>

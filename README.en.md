@@ -1,8 +1,8 @@
 # Google Gemini & Antigravity 3-Month Trial at ¥22.90 (Gemini 4 Ready)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-16T08:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
-> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/gemini-3month-trial) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3month-trial)
+> **Last Updated**: 2026-12-16T19:50:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/gemini-3month-trial) ｜ [GitMCP](https://gitmcp.io/jsnjcm/gemini-3month-trial) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/gemini-3month-trial) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3month-trial)
 
 Self-subscribing to Google AI Pro ($19.99/mo) in China routinely hits regional blocks, foreign card declines, and `.edu` verification walls. With **14,000+ orders fulfilled**, the **3-Month Gemini & Antigravity Trial (¥22.90, under ¥8/month)** lets you test **Gemini 4 (Neon/Carbon/Hydrogen)**, Deep Research, and **Claude Orchestrator** using Alipay or WeChat Pay. We benchmark this entry tier side by side against **¥54.00 Official-Paid Pro (100% Gemini 4 compatible)**, **¥366.00 Legit Paid Ultra**, and **¥44.50 QR Troubleshooting**, plus `cdn-cgi/trace` proxy checks. Note that the **¥22.90** trial covers initial activation only with no post-activation drop warranty, though activation failures receive a **100% full refund**.
 
