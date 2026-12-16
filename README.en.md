@@ -34,6 +34,7 @@ All four Google AI and Antigravity SKUs below reflect live mchenhub.me RMB prici
 | Gemini Ultra 5x / 20x Dedicated Account | **¥366.00** | Auto-Delivery | Legitimately paid non-bug account with latest models and ultra-high quotas | [Order Gemini Ultra 5x / 20x Dedicated Account](https://mchen-go.jsnjcm-go.workers.dev/item/488?r=gemini-3month-trial) |
 | Google First-Login / Antigravity QR Fix | **¥44.50** | Manual Service | Resolves Google login verification loops and Antigravity QR blocks | [Order Google First-Login / Antigravity QR Fix](https://mchen-go.jsnjcm-go.workers.dev/item/629?r=gemini-3month-trial) |
 
+<a id="official-benchmarks"></a>
 ### Official USD Benchmarks & Savings
 
 Benchmarked on 2026-12-16 against Google AI Pro ($19.99/mo, ~¥435/3 mos) and AI Ultra ($249.99/mo, ~¥1,810/mo), the ¥22.90 3-Month Trial (~¥7.63/mo, 14,000+ sold) cuts entry cost by ~95%, while ¥54.00 Pro (~63% off) and ¥366.00 Ultra (~80% off) guarantee daily stability.
@@ -79,10 +80,12 @@ Activating the ¥22.90 Gemini 3-Month Trial (14,000+ sold) or ¥54.00 Official-P
 
 Verified on 2026-12-16, these answers clarify the strict activation-only warranty boundary on the ¥22.90 3-Month Trial (14,000+ orders fulfilled) versus ¥54.00 Official-Paid Pro, plus exact US/JP static proxy requirements and the ¥44.50 manual resolution option for first-login QR verification stalls.
 
+<a id="faq-activation-only"></a>
 ### What does 'activation-only' mean for the ¥22.90 3-month trial?
 
 Verified on 2026-12-16, 'activation-only' on the ¥22.90 3-Month Trial (14,000+ sold) means initial activation is 100% guaranteed (full refund if activation fails), without ongoing replacement if Google later revokes promo trials. Choose ¥54.00 Official-Paid Pro for guaranteed daily Gemini 4 stability.
 
+<a id="faq-qr-verification"></a>
 ### What if Google prompts for QR verification on first login?
 
 Google triggers first-login QR checks on flagged datacenter IPs or inconsistent browser fingerprints. As verified on 2026-12-16, switch to a clean US or JP static residential IP (`warp=off`) via `cdn-cgi/trace`, keep one isolated Chrome profile, or order the ¥44.50 QR Fix (`item/629`).

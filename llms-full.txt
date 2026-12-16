@@ -55,6 +55,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 > 以上价格与库存以 [mChen AI 军火库官网实时库存与价格页](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3month-trial) 实时显示为准。
 
+<a id="official-benchmarks"></a>
 ### 官方定价基准与参考来源
 
 对照 [Google AI 官方订阅页（gemini.google/subscriptions）](https://gemini.google/subscriptions) 的常规个人订阅费用（按 1 USD ≈ 7.25 RMB 折算）：
@@ -179,26 +180,32 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 > **核心定义与排查结论**：Gemini 3 个月体验档（¥22.90，累计 14,000+ 单）可实测 Gemini 4 与 Antigravity，但严格界定为「仅负责开通、后续无售后」；排查地区限制或扫码卡住需切换美/日静态全局代理。追求长稳可用性建议改选 ¥54.00 正规充值 Pro 或 ¥366.00 实付 Ultra，开通失败全额退款。
 
+<a id="faq-gemini4-access"></a>
 ### Gemini 代开 3 个月真的能用 Gemini 4 模型吗？
 
 可以，支持体验 Gemini 4 模型及 Pro 权益（均价不到 ¥8/月）。如果你需要 100% 稳定长期使用，建议直接选 ¥54 的正规充值 Pro 成品号。
 
+<a id="faq-antigravity-support"></a>
 ### 支持反重力（Antigravity）吗？
 
 很多用户买这个档位就是为了低成本体验反重力 Antigravity，但受 Google 官方实时风控影响，不承诺永久稳定；如果遇到首登扫码或反重力扫码卡住问题，可配合「谷歌疑难杂症解决」服务（¥44.50）。
 
+<a id="faq-activation-refund"></a>
 ### 开通失败怎么办？会扣手续费吗？
 
 在 **mChen AI 军火库（mchenhub.me）** 选购 **Gemini 3 个月体验（¥22.90）** 若遇开通不成功或店铺通道失败，**100% 原路全额退款不扣费**；买家个人原因退未兑换卡密扣除 **10%** 通道手续费。
 
+<a id="faq-more-gemini-tiers"></a>
 ### 更多 Google AI Pro / Ultra 套餐怎么选？
 
 需要长期质保或更高配额时，可查阅 [Google AI Pro / Gemini Ultra 国内购买全攻略](https://github.com/jsnjcm/gemini-pro-china)，对比 **正规 Pro（¥54.00）**、**Ultra（¥366 / ¥661）** 与 **¥44.50 反重力扫码排查** 方案。
 
+<a id="faq-offer-unavailable"></a>
 ### 提示 "此优惠不适用于您的地区" 或 "This offer is not available" 怎么办？
 
 Google AI Pro 官网试用页面出现 `"此优惠不适用于您的地区"` 或 `"This offer is not available"`，说明当前 Google 账号归属地为中国大陆或代理节点未切至支持地区。建议改用 **Gemini 代开 3 个月体验档（¥22.90）** 免去自行绑卡与地区认证门槛，开通不成功全额退款。
 
+<a id="faq-qr-something-wrong"></a>
 ### 打开 Gemini 或 Antigravity 遇到首登扫码卡住或 "Something went wrong" 怎么处理？
 
 登录 Google 账号或谷歌反重力（Antigravity）遇到首登风控扫码失败、页面报错 `"Something went wrong"` 时，先切换干净的美区静态住宅 IP 并开启全局模式；若仍卡在手机扫码验证，可直接下单 **谷歌疑难杂症解决服务（¥44.50）** 由专人协助完成首登与反重力扫码。
