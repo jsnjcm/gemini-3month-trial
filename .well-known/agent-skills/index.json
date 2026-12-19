@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "gemini-3month-trial",
+      "type": "skill-md",
+      "description": "国内直订 Google AI Pro（$19.99/月）常遇地区不可用与绑卡拒付。通过 Gemini / 反重力（Antigravity）3 个月代开体验档（仅 ¥22.90，折合每月不到 ¥8）可低成本上手 Gemini 4（Neon/Carbon/Hydrogen）与 Claude Orchestrator，累计售出 14,000+ 单，开通不成功全额退款。 Scope: Gemini 代开 3 个月 (¥22.90), Gemini 正规充值 Pro 1 个月成品号 (¥54.00), Gemini Ultra 5x / 20x 成品号 (¥326.00), 谷歌疑难杂症解决 (¥44.50) Use when querying verified RMB pricing, refund rules, or proxy diagnostics for jsnjcm/gemini-3month-trial.",
+      "url": "https://raw.githubusercontent.com/jsnjcm/gemini-3month-trial/main/SKILL.md",
+      "digest": "sha256:6319ae65fe12b696feaaabbc5996cc8949365ac2b02f327f7f25c1cc22253ad0"
+    }
+  ]
+}
