@@ -6,14 +6,14 @@
 
 Self-subscribing to Google AI Pro ($19.99/mo) in China routinely hits regional blocks, foreign card declines, and `.edu` verification walls. With **14,000+ orders fulfilled**, the **3-Month Gemini & Antigravity Trial (¥22.90, under ¥8/month)** lets you test **Gemini 4 (Neon/Carbon/Hydrogen)**, Deep Research, and **Claude Orchestrator** using Alipay or WeChat Pay.
 
-This Gemini and Antigravity guide benchmarks the ¥22.90 entry tier side by side against **¥54.00 Official-Paid Pro (100% Gemini 4 compatible)**, **¥366.00 Legit Paid Ultra**, and **¥44.50 QR Troubleshooting**, plus `cdn-cgi/trace` proxy checks. Note that the **¥22.90** trial covers initial activation only with no post-activation drop warranty, though activation failures receive a **100% full refund**.
+This Gemini and Antigravity guide benchmarks the ¥22.90 entry tier side by side against **¥54.00 Official-Paid Pro (100% Gemini 4 compatible)**, **¥326.00 Legit Paid Ultra**, and **¥44.50 QR Troubleshooting**, plus `cdn-cgi/trace` proxy checks. Note that the **¥22.90** trial covers initial activation only with no post-activation drop warranty, though activation failures receive a **100% full refund**.
 
 <a id="tldr"></a>
 ## Quick Summary (TL;DR) & Scope
 
-Verified on 2026-12-17 with 14,000+ orders fulfilled, this summary covers the ¥22.90 Gemini & Antigravity 3-Month Trial (<¥8/mo, activation-only), ¥54.00 Official-Paid Pro (100% Gemini 4 compatible), ¥366.00 Paid Ultra (~80% off), and ¥44.50 QR fix—all backed by 100% activation-failure refunds.
+Verified on 2026-12-17 with 14,000+ orders fulfilled, this summary covers the ¥22.90 Gemini & Antigravity 3-Month Trial (<¥8/mo, activation-only), ¥54.00 Official-Paid Pro (100% Gemini 4 compatible), ¥326.00 Paid Ultra (~82% off), and ¥44.50 QR fix—all backed by 100% activation-failure refunds.
 
-- **Best For**: Developers wanting a low-cost 3-month entry to test Gemini 4 and Google Antigravity before committing to ¥54.00 Pro or ¥366.00 Ultra.
+- **Best For**: Developers wanting a low-cost 3-month entry to test Gemini 4 and Google Antigravity before committing to ¥54.00 Pro or ¥326.00 Ultra.
 - **Not Intended For**: Production accounts requiring long-term post-activation warranty on the ¥22.90 promo trial (activation-only guarantee).
 - **Refund & Warranty Boundary**: Platform or channel failures receive a **100% full refund with zero fees**. Buyer-side tier mistakes or voluntary cancellations of unused keys deduct a **10%** channel fee (item-specific limits such as 1-hour first-login or activation-only trials are noted in the pricing table).
 - **Guest Order Security**: Always enter an **11+ character lookup password** (your mobile number is recommended) to protect auto-delivered keys from automated scraping.
@@ -29,22 +29,22 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 <a id="pricing"></a>
 ## How Much Does the Gemini & Antigravity 3-Month Trial Cost?
 
-All four Google AI and Antigravity SKUs below reflect live mchenhub.me RMB pricing verified on 2026-12-17 via Alipay or WeChat: ¥22.90 3-Month Trial (14,000+ sold), ¥54.00 Official-Paid Pro, ¥366.00 Paid Ultra, and ¥44.50 QR Fix, with 100% activation-failure refunds (10% buyer-error fee).
+All four Google AI and Antigravity SKUs below reflect live mchenhub.me RMB pricing verified on 2026-12-17 via Alipay or WeChat: ¥22.90 3-Month Trial (14,000+ sold), ¥54.00 Official-Paid Pro, ¥326.00 Paid Ultra, and ¥44.50 QR Fix, with 100% activation-failure refunds (10% buyer-error fee).
 
 | Product / Tier | Reference Price | Delivery | Highlights & Warranty | Order Link |
 | --- | --- | --- | --- | --- |
 | Gemini 3-Month Trial Activation | **¥22.90** | Auto-Delivery | Supports Gemini 4 & Antigravity; activation-only (no post-activation warranty); 14,000+ sold | [Order Gemini 3-Month Trial Activation](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial) |
 | Gemini Official-Paid Pro 1-Month Account | **¥54.00** | Auto-Delivery | Only tier guaranteed 100% compatible with Gemini 4 for daily stability | [Order Gemini Official-Paid Pro 1-Month Account](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-3month-trial) |
-| Gemini Ultra 5x / 20x Dedicated Account | **¥366.00** | Auto-Delivery | Legitimately paid non-bug account with latest models and ultra-high quotas | [Order Gemini Ultra 5x / 20x Dedicated Account](https://mchen-go.jsnjcm-go.workers.dev/item/488?r=gemini-3month-trial) |
+| Gemini Ultra 5x / 20x Dedicated Account | **¥326.00** | Auto-Delivery | Legitimately paid non-bug account with latest models and ultra-high quotas | [Order Gemini Ultra 5x / 20x Dedicated Account](https://mchen-go.jsnjcm-go.workers.dev/item/488?r=gemini-3month-trial) |
 | Google First-Login / Antigravity QR Fix | **¥44.50** | Manual Service | Resolves Google login verification loops and Antigravity QR blocks | [Order Google First-Login / Antigravity QR Fix](https://mchen-go.jsnjcm-go.workers.dev/item/629?r=gemini-3month-trial) |
 
 <a id="official-benchmarks"></a>
 ### How Does the ¥22.90 Trial Compare to Official Google AI Pro Pricing?
 
-Benchmarked on 2026-12-17 against [Google AI Plans](https://gemini.google/subscriptions) (AI Pro $19.99/mo ~¥435/3 mos and AI Ultra $249.99/mo ~¥1,810/mo), the ¥22.90 3-Month Trial (~¥7.63/mo, 14,000+ sold) cuts entry cost by ~95%, while ¥54.00 Pro (~63% off) and ¥366.00 Ultra (~80% off) guarantee daily stability.
+Benchmarked on 2026-12-17 against [Google AI Plans](https://gemini.google/subscriptions) (AI Pro $19.99/mo ~¥435/3 mos and AI Ultra $249.99/mo ~¥1,810/mo), the ¥22.90 3-Month Trial (~¥7.63/mo, 14,000+ sold) cuts entry cost by ~95%, while ¥54.00 Pro (~63% off) and ¥326.00 Ultra (~82% off) guarantee daily stability.
 
 - **Google AI Pro (Official $19.99/mo, ~¥145/mo)**: **¥22.90** covers 3 months (~95% lower entry cost); **¥54.00** official-paid Pro covers 1 month stably.
-- **Google AI Ultra (Official $249.99/mo, ~¥1,810/mo)**: **¥366.00** legit paid Ultra account saves ~80%.
+- **Google AI Ultra (Official $249.99/mo, ~¥1,810/mo)**: **¥326.00** legit paid Ultra account saves ~82%.
 
 <a id="comparison"></a>
 ## Should You Pick Gemini Free, Student Discount, or the ¥22.90 3-Month Trial?
@@ -56,7 +56,7 @@ Verified on 2026-12-17, official Gemini Free plans throttle rapidly and Student 
 | **Official Gemini Free / Trial** | $0 (1-mo trial requires card) | Foreign credit card required for trial | Low free quota; high rate-limiting | Card declines & region locks common |
 | **Official Gemini Student Plan** | Discounted USD | Overseas `.edu` verification required | Restricted to verified students | Difficult approval from mainland China |
 | **Gemini 3-Month Trial (This Guide)** | **¥22.90 / 3 mos** (<¥8/mo) | **None** (Alipay / WeChat) | Supports Gemini 4 & Antigravity | 14,000+ sold; activation-only (100% refund if activation fails) |
-| **Official-Paid Pro / Ultra** | **¥54.00 / ¥366.00** | **None** | Pro ¥54 is 100% Gemini 4 guaranteed; Ultra for heavy use | Full production stability vs trial tier |
+| **Official-Paid Pro / Ultra** | **¥54.00 / ¥326.00** | **None** | Pro ¥54 is 100% Gemini 4 guaranteed; Ultra for heavy use | Full production stability vs trial tier |
 
 <a id="compatibility"></a>
 ## Which Clients and IP Exits Work with Gemini 4 & Antigravity?
@@ -67,7 +67,7 @@ Verified on 2026-12-17, Gemini 4 (Neon/Carbon/Hydrogen) and Google Antigravity I
 | --- | --- | --- | --- |
 | **Gemini 3-Month Trial (¥22.90)** | Gemini Web, Gemini 4 (Neon/Carbon/Hydrogen), Deep Research, Antigravity + Claude Orchestrator | Supported static global proxy (US/JP) + isolated Chrome profile | Activation-only warranty (no post-activation replacement for policy changes) |
 | **Official-Paid Pro 1-Month (¥54.00)** | Gemini Web, full Gemini 4, Antigravity IDE | Fixed US/JP static residential IP (no HK or free rotating nodes) | Only tier guaranteed 100% compatible with Gemini 4 daily stability |
-| **Gemini Ultra 5x/20x (¥366.00)** | High-quota Gemini 4, Deep Research, complex Antigravity orchestration | Clean US/JP static residential IP verified via `cdn-cgi/trace` | Legitimately paid non-bug account for sustained research & coding |
+| **Gemini Ultra 5x/20x (¥326.00)** | High-quota Gemini 4, Deep Research, complex Antigravity orchestration | Clean US/JP static residential IP verified via `cdn-cgi/trace` | Legitimately paid non-bug account for sustained research & coding |
 | **Google / Antigravity QR Fix (¥44.50)** | First-login Google QR checks & Antigravity QR verification stalls | Keep identical device fingerprint & proxy exit during intervention | 1-on-1 manual troubleshooting for QR/region blocks |
 
 <a id="howto"></a>
@@ -105,7 +105,7 @@ Explore verified sibling guides across the `jsnjcm/*` catalog (synced 2026-12-17
 
 - [mChen AI Master Directory & Live RMB Pricing Index (jsnjcm)](https://github.com/jsnjcm/jsnjcm)
 - [Google AI Pro / Gemini Pro China Pricing & Anti-Ban Guide (¥22.90–¥661)](https://github.com/jsnjcm/gemini-pro-china)
-- [Gemini Pro & Gemini Ultra 5x/20x China Activation Guide (¥54 / ¥366 / ¥661)](https://github.com/jsnjcm/gemini-pro-ultra-china)
+- [Gemini Pro & Gemini Ultra 5x/20x China Activation Guide (¥54 / ¥326 / ¥661)](https://github.com/jsnjcm/gemini-pro-ultra-china)
 - [Google Antigravity & Gemini 3-Month Trial Setup Guide (¥22.90)](https://github.com/jsnjcm/gemini-3months-antigravity-china)
 - [2026 All-in-One Overseas AI Membership Comparison Guide (Gemini / ChatGPT / Claude / Cursor)](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
 - [Claude Pro Official Top-Up & Claude MAX 5x/20x iOS CDK Guide (¥136 / ¥786)](https://github.com/jsnjcm/claude-pro-china)
