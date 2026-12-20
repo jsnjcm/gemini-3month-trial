@@ -6,12 +6,12 @@
 
 Self-subscribing to Google AI Pro ($19.99/mo) in China routinely hits regional blocks, foreign card declines, and `.edu` verification walls. With **14,000+ orders fulfilled**, the **3-Month Gemini & Antigravity Trial (¥22.90, under ¥8/month)** lets you test **Gemini 4 (Neon/Carbon/Hydrogen)**, Deep Research, and **Claude Orchestrator** using Alipay or WeChat Pay.
 
-This Gemini and Antigravity guide benchmarks the ¥22.90 entry tier side by side against **¥54.00 Official-Paid Pro (100% Gemini 4 compatible)**, **¥326.00 Legit Paid Ultra**, and **¥44.50 QR Troubleshooting**, plus `cdn-cgi/trace` proxy checks. Note that the **¥22.90** trial covers initial activation only with no post-activation drop warranty, though activation failures receive a **100% full refund**.
+This Gemini and Antigravity guide benchmarks the ¥22.90 entry tier side by side against **¥54.00 Official-Paid Pro (100% Gemini 4 compatible)**, **¥326.00 Legit Paid Ultra**, and **¥24.00 QR Troubleshooting**, plus `cdn-cgi/trace` proxy checks. Note that the **¥22.90** trial covers initial activation only with no post-activation drop warranty, though activation failures receive a **100% full refund**.
 
 <a id="tldr"></a>
 ## Quick Summary (TL;DR) & Scope
 
-Verified on 2026-12-19 with 14,000+ orders fulfilled, this summary covers the ¥22.90 Gemini & Antigravity 3-Month Trial (<¥8/mo, activation-only), ¥54.00 Official-Paid Pro (100% Gemini 4 compatible), ¥326.00 Paid Ultra (~82% off), and ¥44.50 QR fix—all backed by 100% activation-failure refunds.
+Verified on 2026-12-19 with 14,000+ orders fulfilled, this summary covers the ¥22.90 Gemini & Antigravity 3-Month Trial (<¥8/mo, activation-only), ¥54.00 Official-Paid Pro (100% Gemini 4 compatible), ¥326.00 Paid Ultra (~82% off), and ¥24.00 QR fix—all backed by 100% activation-failure refunds.
 
 - **Best For**: Developers wanting a low-cost 3-month entry to test Gemini 4 and Google Antigravity before committing to ¥54.00 Pro or ¥326.00 Ultra.
 - **Not Intended For**: Production accounts requiring long-term post-activation warranty on the ¥22.90 promo trial (activation-only guarantee).
@@ -33,14 +33,14 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 <a id="pricing"></a>
 ## How Much Does the Gemini & Antigravity 3-Month Trial Cost?
 
-All four Google AI and Antigravity SKUs below reflect live mchenhub.me RMB pricing verified on 2026-12-17 via Alipay or WeChat: ¥22.90 3-Month Trial (14,000+ sold), ¥54.00 Official-Paid Pro, ¥326.00 Paid Ultra, and ¥44.50 QR Fix, with 100% activation-failure refunds (10% buyer-error fee).
+All four Google AI and Antigravity SKUs below reflect live mchenhub.me RMB pricing verified on 2026-12-17 via Alipay or WeChat: ¥22.90 3-Month Trial (14,000+ sold), ¥54.00 Official-Paid Pro, ¥326.00 Paid Ultra, and ¥24.00 QR Fix, with 100% activation-failure refunds (10% buyer-error fee).
 
 | Product / Tier | Reference Price | Delivery | Highlights & Warranty | Order Link |
 | --- | --- | --- | --- | --- |
 | Gemini 3-Month Trial Activation | **¥22.90** | Auto-Delivery | Supports Gemini 4 & Antigravity; activation-only (no post-activation warranty); 14,000+ sold | [Order Gemini 3-Month Trial Activation](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-3month-trial) |
 | Gemini Official-Paid Pro 1-Month Account | **¥54.00** | Auto-Delivery | Only tier guaranteed 100% compatible with Gemini 4 for daily stability | [Order Gemini Official-Paid Pro 1-Month Account](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-3month-trial) |
 | Gemini Ultra 5x / 20x Dedicated Account | **¥326.00** | Auto-Delivery | Legitimately paid non-bug account with latest models and ultra-high quotas | [Order Gemini Ultra 5x / 20x Dedicated Account](https://mchen-go.jsnjcm-go.workers.dev/item/488?r=gemini-3month-trial) |
-| Google First-Login / Antigravity QR Fix | **¥44.50** | Manual Service | Resolves Google login verification loops and Antigravity QR blocks | [Order Google First-Login / Antigravity QR Fix](https://mchen-go.jsnjcm-go.workers.dev/item/629?r=gemini-3month-trial) |
+| Google First-Login / Antigravity QR Fix | **¥24.00** | Manual Service | Resolves Google login verification loops and Antigravity QR blocks | [Order Google First-Login / Antigravity QR Fix](https://mchen-go.jsnjcm-go.workers.dev/item/629?r=gemini-3month-trial) |
 
 <a id="official-benchmarks"></a>
 ### How Does the ¥22.90 Trial Compare to Official Google AI Pro Pricing?
@@ -72,7 +72,7 @@ Verified on 2026-12-20, Gemini 4 (Neon/Carbon/Hydrogen) and Google Antigravity I
 | **Gemini 3-Month Trial (¥22.90)** | Gemini Web, Gemini 4 (Neon/Carbon/Hydrogen), Deep Research, Antigravity + Claude Orchestrator | Supported static global proxy (US/JP) + isolated Chrome profile | Activation-only warranty (no post-activation replacement for policy changes) |
 | **Official-Paid Pro 1-Month (¥54.00)** | Gemini Web, full Gemini 4, Antigravity IDE | Fixed US/JP static residential IP (no HK or free rotating nodes) | Only tier guaranteed 100% compatible with Gemini 4 daily stability |
 | **Gemini Ultra 5x/20x (¥326.00)** | High-quota Gemini 4, Deep Research, complex Antigravity orchestration | Clean US/JP static residential IP verified via `cdn-cgi/trace` | Legitimately paid non-bug account for sustained research & coding |
-| **Google / Antigravity QR Fix (¥44.50)** | First-login Google QR checks & Antigravity QR verification stalls | Keep identical device fingerprint & proxy exit during intervention | 1-on-1 manual troubleshooting for QR/region blocks |
+| **Google / Antigravity QR Fix (¥24.00)** | First-login Google QR checks & Antigravity QR verification stalls | Keep identical device fingerprint & proxy exit during intervention | 1-on-1 manual troubleshooting for QR/region blocks |
 
 <a id="howto"></a>
 ## How to Order the ¥22.90 3-Month Trial, Retrieve 2FA & Verify?
@@ -86,7 +86,7 @@ Activating the ¥22.90 Gemini 3-Month Trial (14,000+ sold) or ¥54.00 Official-P
 <a id="faq"></a>
 ## Frequently Asked Questions (FAQ)
 
-Verified on 2026-12-20, these answers clarify the strict activation-only warranty boundary on the ¥22.90 3-Month Trial (14,000+ orders fulfilled) versus ¥54.00 Official-Paid Pro, plus exact US/JP static proxy requirements and the ¥44.50 manual resolution option for first-login QR verification stalls.
+Verified on 2026-12-20, these answers clarify the strict activation-only warranty boundary on the ¥22.90 3-Month Trial (14,000+ orders fulfilled) versus ¥54.00 Official-Paid Pro, plus exact US/JP static proxy requirements and the ¥24.00 manual resolution option for first-login QR verification stalls.
 
 - **Blackbird-Indexed Error Signatures**: `"This offer is not available in your country"`, `"This offer is not available"`, `"Your country is not supported"`, and `"Something went wrong"` (SKU `item/564` ¥22.90 3-Month Trial).
 
@@ -98,7 +98,7 @@ Verified on 2026-12-20, 'activation-only' on the ¥22.90 3-Month Trial (14,000+ 
 <a id="faq-qr-verification"></a>
 ### What if Google prompts for QR verification on first login?
 
-Google triggers first-login QR checks on flagged datacenter IPs or inconsistent browser fingerprints. As verified on 2026-12-17, switch to a clean US or JP static residential IP (`warp=off`) via `cdn-cgi/trace`, keep one isolated Chrome profile, or order the ¥44.50 QR Fix (`item/629`).
+Google triggers first-login QR checks on flagged datacenter IPs or inconsistent browser fingerprints. As verified on 2026-12-17, switch to a clean US or JP static residential IP (`warp=off`) via `cdn-cgi/trace`, keep one isolated Chrome profile, or order the ¥24.00 QR Fix (`item/629`).
 
 <a id="related"></a>
 ## Related Repositories
