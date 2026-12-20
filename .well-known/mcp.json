@@ -42,8 +42,8 @@
       {
         "path": "AGENTS.md",
         "role": "pricing-invariants",
-        "bytes": 4146,
-        "approx_tokens": 1382
+        "bytes": 5911,
+        "approx_tokens": 1971
       },
       {
         "path": "SKILL.md",
@@ -54,20 +54,20 @@
       {
         "path": "README.en.md",
         "role": "english-digest",
-        "bytes": 18794,
-        "approx_tokens": 6265
+        "bytes": 20559,
+        "approx_tokens": 6853
       },
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 35724,
-        "approx_tokens": 11908
+        "bytes": 37592,
+        "approx_tokens": 12531
       },
       {
         "path": "llms-full.txt",
         "role": "full-context-bundle",
-        "bytes": 41371,
-        "approx_tokens": 13791
+        "bytes": 43239,
+        "approx_tokens": 14413
       }
     ]
   }
