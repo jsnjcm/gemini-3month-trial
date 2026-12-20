@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
   "mcp_version": "1.0",
   "server_name": "io.gitmcp/jsnjcm/gemini-3month-trial",
-  "server_version": "2026.12.20",
+  "server_version": "2026.12.21",
   "description": "Bilingual (zh-CN / en) onboarding guide for the ¥22.90 Gemini & Google Antigravity 3-Month Trial (<¥8/mo, Gemini 4 Neon/Carbon/Hydrogen ready, 14,000+ orders), plus comparisons with Official-Paid Gemini Pro (¥54.00) and Gemini Ultra 5x/20x (¥326.00).",
   "url": "https://gitmcp.io/jsnjcm/gemini-3month-trial",
   "transport": "http",
@@ -36,14 +36,14 @@
       {
         "path": "llms.txt",
         "role": "curated-index",
-        "bytes": 5796,
-        "approx_tokens": 1932
+        "bytes": 5759,
+        "approx_tokens": 1920
       },
       {
         "path": "AGENTS.md",
         "role": "pricing-invariants",
-        "bytes": 4192,
-        "approx_tokens": 1398
+        "bytes": 4146,
+        "approx_tokens": 1382
       },
       {
         "path": "SKILL.md",
@@ -54,20 +54,20 @@
       {
         "path": "README.en.md",
         "role": "english-digest",
-        "bytes": 18985,
-        "approx_tokens": 6329
+        "bytes": 18794,
+        "approx_tokens": 6265
       },
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 35984,
-        "approx_tokens": 11995
+        "bytes": 35724,
+        "approx_tokens": 11908
       },
       {
         "path": "llms-full.txt",
         "role": "full-context-bundle",
-        "bytes": 41692,
-        "approx_tokens": 13898
+        "bytes": 41371,
+        "approx_tokens": 13791
       }
     ]
   }
