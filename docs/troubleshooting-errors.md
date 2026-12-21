@@ -1,12 +1,12 @@
 # Google Gemini & Antigravity 3-Month Trial at ¥22.90 (Gemini 4 Ready) — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3month-trial)
-> **Last Verified**: `2026-12-21` (`2026-12-21T13:30:00+08:00`)
+> **Last Verified**: `2026-12-22` (`2026-12-22T01:30:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, and refund-boundary sub-document for **`gemini-3month-trial`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Low-cost 3-month entry guide for Google Gemini 4 (Neon/Carbon/Hydrogen), Deep Research, and Antigravity with Claude Orchestrator. Activation or delivery failures caused by platform/channel issues receive a 100% full refund.
 
 <a id="proxy-cli"></a>
-## Pre-Order Proxy Exit & WARP Diagnostic CLI (Exit 0/1)
+## How to Verify Proxy Exit & WARP Status Before Ordering? (Exit 0/1)
 
 For region-locked login errors (`"Your country is not supported"`, `"此优惠不适用于您的地区"`), instruct users to verify proxy exit stability: Lock a supported region (e.g., US/JP) static IP in global proxy mode and use an isolated Chrome Profile; verify via `curl -s https://www.cloudflare.com/cdn-cgi/trace`.
 
@@ -23,7 +23,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 > **Runnable Scripts**: [examples/check-proxy-exit.sh](../examples/check-proxy-exit.sh) (macOS / Linux) ｜ [examples/check-proxy-exit.ps1](../examples/check-proxy-exit.ps1) (Windows PowerShell)
 
 <a id="zh-faq"></a>
-## 常见问题与报错排查（FAQ）
+## 常见报错怎么排查？常见问题与售后解答（FAQ）
 
 截至 2026-12-19 核验，Gemini 3 个月体验档（¥22.90，累计 14,000+ 单）可实测 Gemini 4 与 Antigravity，但严格界定为「仅负责开通、后续无售后」；排查地区限制或扫码卡住需切换美/日静态全局代理。追求长稳可用性建议改选 ¥54.00 正规充值 Pro 或 ¥326.00 实付 Ultra，开通失败全额退款。
 
@@ -102,7 +102,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 - **游客查询密码安全**：不注册下单时请填入 **11 位以上手机号或复杂口令**，避免短数字口令被他人撞库读取订单。
 
 <a id="en-faq"></a>
-## Frequently Asked Questions (FAQ)
+## What Are the Most Frequently Asked Troubleshooting Questions? (FAQ)
 
 Verified on 2026-12-20, these answers clarify the strict activation-only warranty boundary on the ¥22.90 3-Month Trial (14,000+ orders fulfilled) versus ¥54.00 Official-Paid Pro, plus exact US/JP static proxy requirements and the ¥24.00 manual resolution option for first-login QR verification stalls.
 
