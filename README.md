@@ -208,7 +208,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 <a id="faq-more-gemini-tiers"></a>
 ### 更多 Google AI Pro / Ultra 套餐怎么选？
 
-需要长期质保或更高配额时，可查阅 [Google AI Pro / Gemini Ultra 国内购买全攻略](https://github.com/jsnjcm/gemini-pro-china)，对比 **正规 Pro（¥54.00）**、**Ultra（¥326 / ¥651）** 与 **¥24.00 反重力扫码排查** 方案。
+需要长期质保或更高配额时，可查阅 [Google AI Pro / Gemini Ultra 国内购买全攻略](https://github.com/jsnjcm/gemini-pro-china)，对比 **正规 Pro（¥54.00）**、**Ultra（¥326 / ¥656）** 与 **¥24.00 反重力扫码排查** 方案。
 
 <a id="faq-offer-unavailable"></a>
 ### 提示 "此优惠不适用于您的地区" 或 "This offer is not available" 怎么办？
@@ -240,7 +240,7 @@ Google AI Pro 官网试用页面出现 `"此优惠不适用于您的地区"` 或
 - **低成本尝鲜 Gemini 4 与反重力**：选 **Gemini 代开 3 个月（¥22.90，自动发货）**，折合每月不到 ¥8，支持实测 Gemini 4（Neon / Carbon / Hydrogen）与 Claude Orchestrator 编排。
 - **对比免费试用与学生认证门槛**：无外币卡或未通过教育资质审核时，直接用 **¥22.90 三个月体验档** 替代折腾学生价或免费试用。
 - **Antigravity 扫码与风控排查**：桌面端与首登扫码异常可查看 [反重力 Antigravity 3 个月体验与风控避坑攻略](https://github.com/jsnjcm/gemini-3months-antigravity-china)，或选用 **谷歌疑难杂症解决（¥24.00）**。
-- **升级长期主力或高配额**：需要完整质保与高并发额度时，转至 [Gemini Pro / Gemini Ultra 5x 20x 全系价格与代充指南](https://github.com/jsnjcm/gemini-pro-ultra-china)（正规 Pro ¥54 / Ultra ¥326–¥651）。
+- **升级长期主力或高配额**：需要完整质保与高并发额度时，转至 [Gemini Pro / Gemini Ultra 5x 20x 全系价格与代充指南](https://github.com/jsnjcm/gemini-pro-ultra-china)（正规 Pro ¥54 / Ultra ¥326–¥656）。
 
 <a id="related"></a>
 ## 相关推荐（Related Guides）
