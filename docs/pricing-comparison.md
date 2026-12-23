@@ -1,7 +1,7 @@
 # Google Gemini & Antigravity 3-Month Trial at ¥22.90 (Gemini 4 Ready) — RMB Pricing & USD Comparison
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Error Troubleshooting (troubleshooting-errors.md)](./troubleshooting-errors.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3month-trial)
-> **Last Verified**: `2026-12-23` (`2026-12-23T07:30:00+08:00`)
+> **Last Verified**: `2026-12-23` (`2026-12-23T19:45:00+08:00`)
 
 **`docs/pricing-comparison.md`** is the verified RMB pricing, official USD benchmark, and delivery-mode comparison sub-document for **`gemini-3month-trial`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Low-cost 3-month entry guide for Google Gemini 4 (Neon/Carbon/Hydrogen), Deep Research, and Antigravity with Claude Orchestrator. Check real-time stock and Alipay/WeChat checkout via the [Official Store Portal](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3month-trial).
 
@@ -28,6 +28,7 @@
 | Gemini Ultra 5x / 20x 成品账号 | ¥326.00 | 自动发货 | 实付非 bug 号，高用量与最新模型 | [查看并购买 Gemini Ultra 5x / 20x 成品账号](https://mchen-go.jsnjcm-go.workers.dev/item/488?r=gemini-3month-trial) |
 | 谷歌疑难杂症解决（首登扫码 / 反重力扫码） | ¥24.00 | 人工处理 | 解决首登验证、反重力扫码卡住等问题 | [查看并购买 谷歌疑难杂症解决（首登扫码 / 反重力扫码）](https://mchen-go.jsnjcm-go.workers.dev/item/629?r=gemini-3month-trial) |
 
+> [!NOTE]
 > 以上价格与库存以 [mChen AI 军火库官网实时库存与价格页](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-3month-trial) 实时显示为准。
 
 <a id="zh-official-benchmarks"></a>
